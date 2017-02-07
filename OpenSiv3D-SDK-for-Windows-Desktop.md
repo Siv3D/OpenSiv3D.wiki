@@ -1,4 +1,4 @@
-## 1. Installing OpenSiv3D SDK ##
+## 1. Installing OpenSiv3D SDK
 - Run <a href="http://siv3d.jp/downloads/Siv3D/OpenSiv3D(0.0.6)Installer.exe">**OpenSiv3D SDK Installer**</a>.
  - Use the Control Panel to uninstall OpenSiv3D SDK
 
