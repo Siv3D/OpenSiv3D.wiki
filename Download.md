@@ -1,6 +1,6 @@
 ***
 
-# OpenSiv3D SDK for Windows Desktop
+# Windows Desktop
 
 ## 1. Installing OpenSiv3D SDK ##
 - Run <a href="http://siv3d.jp/downloads/Siv3D/OpenSiv3D(0.0.6)Installer.exe">**OpenSiv3D SDK Installer**</a>.
@@ -18,7 +18,7 @@
 
 ***
 
-# OpenSiv3D SDK for macOS
+# macOS
 ## 1. Copying OpenSiv3D Project Template ##
 - Download <a href="http://siv3d.jp/downloads/Siv3D/siv3d_v0.0.6_macOS.zip">**OpenSiv3D Project Template**</a>.
 
