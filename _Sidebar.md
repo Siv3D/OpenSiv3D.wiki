@@ -1,4 +1,6 @@
-## <a href="">Download</a>
+[Home](https://github.com/Siv3D/OpenSiv3D/wiki)
+
 [Download](https://github.com/Siv3D/OpenSiv3D/Download)
-<h4>download</h4>
-download
+
+[License](https://github.com/Siv3D/OpenSiv3D/License)
+
