@@ -1,4 +1,4 @@
 - [Home](https://github.com/Siv3D/OpenSiv3D/wiki)
-- [Download](https://github.com/Siv3D/OpenSiv3D/wiki/Download)
+- [Download (Windows)](https://github.com/Siv3D/OpenSiv3D/wiki/Download#windows-desktop)
+- [Download (macOS)](https://github.com/Siv3D/OpenSiv3D/wiki/Download#macOS)
 - [License](https://github.com/Siv3D/OpenSiv3D/wiki/License)
-
