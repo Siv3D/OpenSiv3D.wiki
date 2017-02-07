@@ -1,7 +1,3 @@
-***
-
-# Windows Desktop
-
 ## 1. Installing OpenSiv3D SDK ##
 - Run <a href="http://siv3d.jp/downloads/Siv3D/OpenSiv3D(0.0.6)Installer.exe">**OpenSiv3D SDK Installer**</a>.
  - Use the Control Panel to uninstall OpenSiv3D SDK
@@ -16,11 +12,4 @@
 1. On the **Build** menu, click **Build Solution**.
 1. On the **Debug** menu, click **Start Debugging**.
 
-***
-
-# macOS
-## 1. Copying OpenSiv3D Project Template ##
-- Download <a href="http://siv3d.jp/downloads/Siv3D/siv3d_v0.0.6_macOS.zip">**OpenSiv3D Project Template**</a>.
-
-## 2. Opening a C++/OpenSiv3D Project
 
