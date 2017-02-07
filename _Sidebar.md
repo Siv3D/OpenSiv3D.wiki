@@ -8,14 +8,14 @@
 - [License](https://github.com/Siv3D/OpenSiv3D/wiki/License)
 - [Contacts](https://github.com/Siv3D/OpenSiv3D/wiki/Contacts)
 
-#### Support
+##### Support
 - Forum
 - Slack
 - Donations
 
 #### Tutorial
 
-### Documentation
+##### Documentation
 
 
 
