@@ -1,5 +1,9 @@
+| Name            | Date       | Requirements                  |
+|:---------------:|:-------------:|:------------------------------|
+| <a href="http://siv3d.jp/downloads/Siv3D/OpenSiv3D(0.0.6)Installer.exe">**OpenSiv3D(0.0.6)Installer**</a> | 30 January 2016 | Windows 7 SP1 / 8.1 / 10<br>Microsoft Visual C++ 2015 Update 3 |
+
 ## 1. Installing OpenSiv3D SDK
-- Run <a href="http://siv3d.jp/downloads/Siv3D/OpenSiv3D(0.0.6)Installer.exe">**OpenSiv3D SDK Installer**</a>.
+- Run **OpenSiv3D Installer**.
  - Use the Control Panel to uninstall OpenSiv3D SDK
 
 ## 2. Creating a C++/OpenSiv3D Project
@@ -11,5 +15,4 @@
 1. Click **Main.cpp** and then the file is opened in the Visual Studio editor. 
 1. On the **Build** menu, click **Build Solution**.
 1. On the **Debug** menu, click **Start Debugging**.
-
 
