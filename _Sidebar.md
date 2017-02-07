@@ -1,19 +1,19 @@
-#### Download
+### Download
 - [Windows Desktop](https://github.com/Siv3D/OpenSiv3D/wiki/OpenSiv3D-SDK-for-Windows-Desktop)
 - [macOS](https://github.com/Siv3D/OpenSiv3D/wiki/OpenSiv3D-SDK-for-macOS)
 
-#### About
+### About
 - [Home](https://github.com/Siv3D/OpenSiv3D/wiki)
 - [Features](https://github.com/Siv3D/OpenSiv3D/wiki/Features)
 - [License](https://github.com/Siv3D/OpenSiv3D/wiki/License)
 - [Contacts](https://github.com/Siv3D/OpenSiv3D/wiki/Contacts)
 
-##### Support
+### Support
 - Forum
 - Slack
 - Donations
 
-#### Tutorial
+### Tutorial
 
 ##### Documentation
 
