@@ -16,8 +16,7 @@ void Main()
 			{
 				image[image.size() - Point(1, 1)].a = 254;
 				image.save(FileSystem::ParentPath(drop.path)
-					+ FileSystem::BaseName(drop.path)
-					+ L"_a.png");
+					+ FileSystem::BaseName(drop.path) + L"_a.png");
 			}
 		}
 
