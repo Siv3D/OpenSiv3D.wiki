@@ -1,6 +1,14 @@
-## Alpha254
+# Alpha254
+Improve your image quality for Twitter. Alpha254 adds a transparency pixel on your image to prevent it compressing into a JPEG.
+
+### How to use
+- Drag and drop your image into the window.
+- The image with a transparency pixel will be saved as (original name)_a.png.
+
 ### Downloads
 - Alpha254 for Windows
+
+### Source code
 
 ```cpp
 # include <Siv3D.hpp>
