@@ -1,4 +1,6 @@
 ## Alpha254
+### Downloads
+- Alpha254 for Windows
 
 ```cpp
 # include <Siv3D.hpp>
