@@ -6,7 +6,7 @@ Improve your image quality for Twitter. Alpha254 adds a transparency pixel on yo
 - The image with a transparency pixel will be saved as (original name)_a.png.
 
 ### Downloads
-- Alpha254 for Windows
+- [Alpha254 for Windows](https://github.com/Siv3D/OpenSiv3D/wiki/demos/Alpha254.zip)
 
 ### Source code
 
