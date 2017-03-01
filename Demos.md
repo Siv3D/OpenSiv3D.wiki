@@ -1,5 +1,5 @@
 # Alpha254
-Improve your image quality for Twitter. Alpha254 adds a transparency pixel on your image to prevent it compressing into a JPEG.
+Improve your image quality on Twitter. Alpha254 adds a transparency pixel on your image to prevent it compressing into a JPEG.
 
 ### How to use
 - Drag and drop your image into the window.
