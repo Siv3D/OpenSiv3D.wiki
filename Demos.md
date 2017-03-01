@@ -7,6 +7,7 @@ Improve your image quality for Twitter. Alpha254 adds a transparency pixel on yo
 
 ### Downloads
 - [Alpha254 for Windows](https://github.com/Siv3D/OpenSiv3D/wiki/demos/Alpha254.zip)
+- Alpha254 for macOS (Coming soon...)
 
 ### Source code
 
