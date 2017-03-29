@@ -4,7 +4,7 @@
 
 ## 1. Installing OpenSiv3D SDK
 - Run **OpenSiv3D Installer**.
- - Use the Control Panel to uninstall OpenSiv3D SDK.
+  - Use the Control Panel to uninstall OpenSiv3D SDK.
 
 ## 2. Creating a C++/OpenSiv3D Project
 1. Lanuch Visual Studio 2017 and create a project by pointing to **New** on the **File** menu, and then clicking **Project**.
