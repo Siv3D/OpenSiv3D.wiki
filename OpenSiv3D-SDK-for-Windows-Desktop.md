@@ -12,6 +12,8 @@
 :warning: If no OpenSiv3D project is shown on the list. Project templates should be re-scanned. Open command line and move to _Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE_ and run `devenv.exe /InstallVSTemplates` .
 1. Type a name for the project.
 1. Click **OK** to create the project.
+
+## 3. Building a C++/OpenSiv3D Project
 1. **Main.cpp** which contains a sample code is added in the **Source Files** folder in **Solution Explorer**.
 1. Click **Main.cpp** and then the file is opened in the Visual Studio editor. 
 1. On the **Build** menu, click **Build Solution**.
