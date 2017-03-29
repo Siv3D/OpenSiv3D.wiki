@@ -9,7 +9,7 @@
 ## 2. Creating a C++/OpenSiv3D Project
 - Lanuch Visual Studio 2017 and create a project by pointing to **New** on the **File** menu, and then clicking **Project**.
 - Click **Visual C++** project types pane and then click **OpenSiv3D(x.x.x)**.  
-> :warning: If no OpenSiv3D project is shown on the list. Project templates should be re-scanned. Open command line and move to _Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE_ and run `devenv.exe /InstallVSTemplates` .
+> :warning: If no OpenSiv3D project is shown on the list. Project templates should be re-scanned. Open command line and move to _Program Files (x86)\Microsoft Visual Studio\2017\Community\Common7\IDE_ and run `devenv /InstallVSTemplates` .
 - Type a name for the project.
 - Click **OK** to create the project.
 
