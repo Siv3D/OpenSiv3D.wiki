@@ -18,25 +18,25 @@ Build with [OpenSiv3D 0.0.8](https://github.com/Siv3D/OpenSiv3D)
 
 void Main()
 {
-	Logger::RemoveLogOnExit();
-	Window::SetTitle(L"Alpha254 | [L] License [Esc] Close");
-	
-	while (System::Update())
-	{
-		for (const auto& drop : DragDrop::GetDroppedFilePaths())
-		{
-			if (Image image{ drop.path })
-			{
-				image[image.size() - Point(1, 1)].a = 254;
-				image.save(FileSystem::ParentPath(drop.path)
-					+ FileSystem::BaseName(drop.path) + L"_a.png");
-			}
-		}
+    Logger::RemoveLogOnExit();
+    Window::SetTitle(L"Alpha254 | [L] License [Esc] Close");
+    
+    while (System::Update())
+    {
+        for (const auto& drop : DragDrop::GetDroppedFilePaths())
+        {
+            if (Image image{ drop.path })
+            {
+                image[image.size() - Point(1, 1)].a = 254;
+                image.save(FileSystem::ParentPath(drop.path)
+                    + FileSystem::BaseName(drop.path) + L"_a.png");
+            }
+        }
 
-		if (KeyL.down())
-		{
-			System::OpenLicenses();
-		}
-	}
+        if (KeyL.down())
+        {
+            System::OpenLicenses();
+        }
+    }
 }
 ```
