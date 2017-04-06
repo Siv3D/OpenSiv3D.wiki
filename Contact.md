@@ -3,6 +3,8 @@ If you have a special request that you would like to discuss with the Siv3D team
 
 `reputeless📧gmail.com`
 
+![](https://github.com/Siv3D/Siv3D-kun/blob/master/1/mail.png)
+
 ## Social Media
 
 [twitter.com/@Reputeless](https://twitter.com/Reputeless)
