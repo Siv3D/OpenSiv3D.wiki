@@ -3,7 +3,7 @@ If you have a special request that you would like to discuss with the Siv3D team
 
 `reputeless📧gmail.com`
 
-![](https://github.com/Siv3D/Siv3D-kun/blob/master/1/mail.png)
+<img src ="https://github.com/Siv3D/Siv3D-kun/blob/master/1/mail.png" width="240" height="240" align="right">
 
 ## Social Media
 
