@@ -1,6 +1,6 @@
 | Name           | Date       | Requirements                  |
 |:---------------|:-----------|:------------------------------|
-| <a href="http://siv3d.jp/downloads/Siv3D/OpenSiv3D(0.0.8)Installer.exe">**OpenSiv3D 0.0.8 Installer**</a> | 29 March 2017 | Windows 7 SP1 / 8.1 / 10<br>Microsoft Visual C++ 2017 |
+| <a href="http://siv3d.jp/downloads/Siv3D/OpenSiv3D(0.0.9)Installer.exe">**OpenSiv3D 0.0.9 Installer**</a> | 15 March 2017 | Windows 7 SP1 / 8.1 / 10<br>Microsoft Visual C++ 2017 |
 
 ## 1. Installing OpenSiv3D SDK
 - Run **OpenSiv3D Installer**.
