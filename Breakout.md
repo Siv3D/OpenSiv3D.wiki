@@ -10,13 +10,13 @@ void Main()
     const double speed = 8.0;
     Vec2 ballSpeed(0, -speed);
     Array<Rect> blocks = Iota2D(Window::Width() / blockSize.x, 5).asArray()
-    .map([=](Point p){ return Rect(p * blockSize, blockSize).moveBy(0, 60); });
+        .map([=](Point p) { return Rect(p * blockSize, blockSize).moveBy(0, 60); });
 
     while (System::Update())
     {
         const Rect bar(Arg::center(Cursor::Pos().x, 420), 60, 10);
         ball.moveBy(ballSpeed);
-        
+
         for (auto it = blocks.begin(); it != blocks.end(); ++it)
         {
             if (it->intersects(ball))
@@ -27,10 +27,7 @@ void Main()
             }
         }
 
-        for (auto const& block : blocks)
-        {
-            block.stretched(-1).draw(HSV(block.y - 40));
-        }
+        blocks.each([](const Rect& b) { b.stretched(-1).draw(HSV(b.y - 40)); });
 
         if (ball.y < 0 && ballSpeed.y <  0)
         {
