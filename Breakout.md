@@ -7,28 +7,22 @@ void Main()
 {
     const Size blockSize(40, 20);
     const double speed = 8.0;
-    Rect bar(60, 10);
     Circle ball(320, 400, 8);
     Vec2 ballSpeed(0, -speed);
 
-    Array<Rect> blocks;
-    for (auto p : step({ Window::Width() / blockSize.x , 5 }))
-    {
-        blocks.emplace_back((p*blockSize).moveBy(0, 60), blockSize);
-    }
+    Array<Rect> blocks = Iota2D(Window::Width() / blockSize.x, 5).asArray().map(
+        [=](Point p){ return Rect(p * blockSize, blockSize).moveBy(0, 60); });
 
     while (System::Update())
     {
+        const Rect bar(Arg::center(Cursor::Pos().x, 420), 60, 10);
         ball.moveBy(ballSpeed);
-        bar.setCenter(Cursor::Pos().x, 420);
-
+        
         for (auto it = blocks.begin(); it != blocks.end(); ++it)
         {
             if (it->intersects(ball))
             {
-                (it->bottom().intersects(ball) || it->top().intersects(ball)
-                    ? ballSpeed.y : ballSpeed.x) *= -1;
-
+                (it->bottom().intersects(ball) || it->top().intersects(ball) ? ballSpeed.y : ballSpeed.x) *= -1;
                 blocks.erase(it);
                 break;
             }
