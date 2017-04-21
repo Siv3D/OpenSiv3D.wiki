@@ -6,8 +6,8 @@
 void Main()
 {
     const Size blockSize(40, 20);
-    const double speed = 8.0;
     Circle ball(320, 400, 8);
+    const double speed = 8.0;
     Vec2 ballSpeed(0, -speed);
     Array<Rect> blocks = Iota2D(Window::Width() / blockSize.x, 5).asArray()
     .map([=](Point p){ return Rect(p * blockSize, blockSize).moveBy(0, 60); });
