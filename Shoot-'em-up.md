@@ -6,7 +6,7 @@ void Main()
     Graphics::SetBackground(ColorF(0.2, 0.6, 1.0));
 
     Array<Vec2> shots, bullets, enemies;
-    Circle player(300, 400, 16);
+    Circle player(320, 400, 16);
     int32 count = 0, crash = 0, score = 0, highSore = 0;
 
     while (System::Update())
