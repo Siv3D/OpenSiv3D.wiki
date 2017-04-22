@@ -27,8 +27,6 @@ void Main()
             }
         }
 
-        blocks.each([](const Rect& b) { b.stretched(-1).draw(HSV(b.y - 40)); });
-
         if (ball.y < 0 && ballSpeed.y <  0)
         {
             ballSpeed.y *= -1;
@@ -44,6 +42,7 @@ void Main()
             ballSpeed = Vec2((ball.x - bar.center().x) / 8, -ballSpeed.y).setLength(speed);
         }
 
+        blocks.each([](const Rect& b) { b.stretched(-1).draw(HSV(b.y - 40)); });
         ball.draw();
         bar.draw();
     }
