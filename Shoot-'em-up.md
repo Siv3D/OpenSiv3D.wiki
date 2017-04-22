@@ -75,7 +75,7 @@ void Main()
 
         highSore = Max(score, highSore);
 
-        Window::SetTitle(L"Siv Shooting | [Z]: shot / 十字キー: 移動 Hi:{} / {}"_fmt(highSore, score));
+        Window::SetTitle(L"Siv Shooting | [Z]: shot | Arrow keys: Move | Hi:{} | {}"_fmt(highSore, score));
     }
 }
 ```
