@@ -27,7 +27,7 @@ void Main()
             }
         }
 
-        if (ball.y < 0 && ballSpeed.y <  0)
+        if (ball.y < 0 && ballSpeed.y < 0)
         {
             ballSpeed.y *= -1;
         }
