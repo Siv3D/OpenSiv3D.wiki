@@ -16,6 +16,7 @@
 - Donations
 
 ### Tutorial
+- [Hello, Siv3D!](https://github.com/Siv3D/OpenSiv3D/wiki/Hello,-Siv3D!)
 
 ### Example
 - [Breakout](https://github.com/Siv3D/OpenSiv3D/wiki/Breakout)
