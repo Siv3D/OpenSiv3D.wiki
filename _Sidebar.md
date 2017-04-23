@@ -17,7 +17,7 @@
 - Donations
 
 ### Tutorial
-1. [Hello, Siv3D!](https://github.com/Siv3D/OpenSiv3D/wiki/Hello,-Siv3D!)
+1. [Hello, Siv3D](https://github.com/Siv3D/OpenSiv3D/wiki/Hello,-Siv3D)
 1. Drawing shapes
 
 ### Documentation
