@@ -14,8 +14,6 @@ void Main()
 ✅ `while (System::Update())` keeps looping until the window is closed or Esc key is pressed  
 ✅ The main loop runs at 60 FPS (frames per second)  
 
-メインループ while (System::Update()) を書くと、ウィンドウが閉じられる か、Esc キーが押される までアプリケーションが実行され続けます。
-
 ```cpp
 # include <Siv3D.hpp>
 
@@ -30,6 +28,7 @@ void Main()
 
 ## Writes to the console output window
 ✅ `Log <<` prints text and value to the console output window of your IDE 
+
 ```cpp
 # include <Siv3D.hpp>
 
