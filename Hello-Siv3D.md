@@ -61,7 +61,7 @@ Hello, Siv3D!<br>
 {1,2,3,4,5,6,7,8,9,10}<br>
 </blockquote>
 
-## 2D Coordinate System
+## 2D coordinate system
 
 ```cpp
 # include <Siv3D.hpp>
