@@ -50,6 +50,13 @@
 |MultiPolygon|     |
 |LineString|     |
 
+## Color
+
+|     |     |
+|:---|:---:|
+|Color|     |
+|ColorF|     |
+|HSV|     |
 
 
 
