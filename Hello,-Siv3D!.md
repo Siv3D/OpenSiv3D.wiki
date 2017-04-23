@@ -73,7 +73,7 @@ Hello, Siv3D!<br>
 
 ```
 
-### Color the world
+## Color the world
 
 ```cpp
 
