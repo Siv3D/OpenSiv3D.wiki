@@ -26,7 +26,7 @@ void Main()
 }
 ```
 
-## Writes to the console output window
+## Writing to the console output window
 ✅ `Log <<` prints text and value to the console output window of your IDE 
 
 ```cpp
@@ -75,7 +75,7 @@ void Main()
 }
 ```
 
-## Move a circle
+## Moving a circle
 
 ```cpp
 # include <Siv3D.hpp>
@@ -91,7 +91,7 @@ void Main()
 }
 ```
 
-## Color the world
+## Coloring the world
 
 ```cpp
 # include <Siv3D.hpp>
