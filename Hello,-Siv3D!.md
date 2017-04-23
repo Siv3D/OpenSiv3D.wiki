@@ -64,19 +64,54 @@ Hello, Siv3D!<br>
 ## 2D Coordinate System
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+    while (System::Update())
+    {
+        Window::SetTitle(Cursor::Pos());
+    }
+}
 ```
 
 ## Move a circle
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+    while (System::Update())
+    {
+        Window::SetTitle(Cursor::Pos());
+
+        Circle(Cursor::Pos(), 40).draw();
+    }
+}
 ```
 
 ## Color the world
 
 ```cpp
+# include <Siv3D.hpp>
 
+void Main()
+{
+    Graphics::SetBackground(Palette::White);
+
+    while (System::Update())
+    {
+        for (int32 i = 0; i < 36; ++i)
+        {
+            const double angle = i * 10_deg + System::FrameCount() * 0.1_deg;
+
+            const Vec2 pos = Circular(200, angle) + Window::Center();
+
+            RectF(25).setCenter(pos).rotated(angle).draw(HSV(i * 10));
+        }
+    }
+}
 ```
 
 
