@@ -2,7 +2,7 @@
 - Vec2::cross()
 - 2D Sprite up to 4M vertices or 4M indices
 - More Geometry2D::Intersect()
-- Point/Circle/Rect/RectF/Triangle/Quad leftClicked(), rightPressed(), ... mouseOver()
+- Point / Circle / Rect / RectF / Triangle / Quad leftClicked(), rightPressed(), ... mouseOver()
 
 ---------------------------
 
