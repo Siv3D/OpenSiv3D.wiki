@@ -11,7 +11,7 @@ Improve your image quality on Twitter. Alpha254 adds a transparency pixel on you
 - [Alpha254 for Linux](https://github.com/Siv3D/OpenSiv3D/wiki/demos/alpha254_linux.zip) (Thanks @wynd2608)
 
 ### Source code
-Build with [OpenSiv3D 0.0.8](https://github.com/Siv3D/OpenSiv3D)
+Build with [OpenSiv3D v0.1.0](https://github.com/Siv3D/OpenSiv3D)
 
 ```cpp
 # include <Siv3D.hpp>
@@ -35,7 +35,7 @@ void Main()
 
         if (KeyL.down())
         {
-            System::OpenLicenses();
+            System::ShowLicenses();
         }
     }
 }
