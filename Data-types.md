@@ -1,3 +1,4 @@
+## Primitive
 
 |     |     |
 |:---|:---:|
@@ -14,10 +15,14 @@
 |size_t|     |
 |bool|     |
 
+## Character and text
+
 |     |     |
 |:---|:---:|
 |wchar|     |
 |String|     |
+
+## Vector
 
 |     |     |
 |:---|:---:|
@@ -29,6 +34,7 @@
 |Float4|     |
 |Vec4|     |
 
+## Shape
 
 |     |     |
 |:---|:---:|
@@ -39,8 +45,10 @@
 |Triangle|     |
 |Quad|     |
 |Ellipse|     |
-|Ellipse|     |
-|Ellipse|     |
+|RoundRect|     |
+|Polygon|     |
+|MultiPolygon|     |
+|LineString|     |
 
 
 
