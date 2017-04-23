@@ -18,7 +18,7 @@
 
 ### Tutorial
 1. [Hello, Siv3D!](https://github.com/Siv3D/OpenSiv3D/wiki/Hello,-Siv3D!)
-1. Drawing a shape
+1. Drawing shapes
 
 ### Documentation
 - [Data types](https://github.com/Siv3D/OpenSiv3D/wiki/Data-types)
