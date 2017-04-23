@@ -21,6 +21,7 @@
 
 ### Documentation
 - [Data types](https://github.com/Siv3D/OpenSiv3D/wiki/Data-types)
+- [Easing](https://github.com/Siv3D/OpenSiv3D/wiki/Easing)
 
 ### Example
 - [Breakout](https://github.com/Siv3D/OpenSiv3D/wiki/Breakout)
