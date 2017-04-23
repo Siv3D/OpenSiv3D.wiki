@@ -19,6 +19,9 @@
 ### Tutorial
 - [Hello, Siv3D!](https://github.com/Siv3D/OpenSiv3D/wiki/Hello,-Siv3D!)
 
+### Documentation
+- [Data types](https://github.com/Siv3D/OpenSiv3D/wiki/Data-types)
+
 ### Example
 - [Breakout](https://github.com/Siv3D/OpenSiv3D/wiki/Breakout)
 - [Shoot 'em up](https://github.com/Siv3D/OpenSiv3D/wiki/Shoot-'em-up)
