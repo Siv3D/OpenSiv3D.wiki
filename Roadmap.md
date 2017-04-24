@@ -19,6 +19,7 @@
 - [x] EasingController
 - [x] Timer::duration() / durationF()
 - [x] Timer::progress1_0() / progress0_1()
+- [x] Circle::drawFrame()
 
 ---------------------------
 
