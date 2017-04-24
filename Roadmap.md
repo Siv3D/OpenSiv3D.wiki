@@ -9,10 +9,10 @@
 - [ ] 2D Graphics
 
 #### 0.1.1
-- Vec2::cross()
-- 2D Sprite up to 4M vertices or 4M indices
-- More Geometry2D::Intersect()
-- Point / Circle / Rect / RectF / Triangle / Quad leftClicked(), rightPressed(), ... mouseOver()
+- [x] Vec2::cross()
+- [x] 2D Sprite up to 4M vertices or 4M indices
+- [x] More Geometry2D::Intersect()
+- [x] Point / Circle / Rect / RectF / Triangle / Quad leftClicked(), rightPressed(), ... mouseOver()
 
 ---------------------------
 
@@ -140,6 +140,5 @@
 - [x] FileSystem (Partial)
 
 ---------------------------
-
 
 
