@@ -1,3 +1,13 @@
+#### 0.4
+- [ ] GUI
+
+#### 0.3
+- [ ] Gamepad
+- [ ] Sound
+
+#### 0.2
+- [ ] 2D Graphics
+
 #### 0.1.1
 - Vec2::cross()
 - 2D Sprite up to 4M vertices or 4M indices
