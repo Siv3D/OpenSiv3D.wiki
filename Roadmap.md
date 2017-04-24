@@ -18,7 +18,7 @@
 - [x] Point / Circle / Rect / RectF / Triangle / Quad leftClicked(), rightPressed(), ... mouseOver()
 - [x] EasingController
 - [x] Timer::duration() / durationF()
-- [x] Timer::progress1_0()
+- [x] Timer::progress1_0() / progress0_1()
 
 ---------------------------
 
