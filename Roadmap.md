@@ -22,6 +22,9 @@
 - [x] Circle::drawFrame()
 - [x] HamFramework/Rx (experimental)
 - [x] HamFramework/MiniScene
+- [ ] BlendState
+- [ ] Ellipse
+- [ ] System::Update(FPS)
 
 ---------------------------
 
