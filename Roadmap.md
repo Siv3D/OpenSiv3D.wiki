@@ -22,9 +22,9 @@
 - [x] Circle::drawFrame()
 - [x] HamFramework/Rx (experimental)
 - [x] HamFramework/MiniScene
+- [x] Graphics::SetTargetFrameRateHz() / GetTargetFrameRateHz()
 - [ ] BlendState
 - [ ] Ellipse
-- [ ] System::Update(FPS)
 
 ---------------------------
 
