@@ -24,6 +24,7 @@
 - [x] HamFramework/MiniScene
 - [x] Graphics::SetTargetFrameRateHz() / GetTargetFrameRateHz()
 - [x] BlendState
+- [x] Viewport
 - [ ] Ellipse
 
 ---------------------------
