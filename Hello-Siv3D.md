@@ -100,11 +100,15 @@ void Main()
 {
     Graphics::SetBackground(Palette::White);
 
+    double t = 0.0;
+
     while (System::Update())
     {
+        t += System::DeltaTime();
+
         for (int32 i = 0; i < 36; ++i)
         {
-            const double angle = i * 10_deg + System::FrameCount() * 0.1_deg;
+            const double angle = i * 10_deg + t * 30_deg;
 
             const Vec2 pos = Circular(200, angle) + Window::Center();
 
