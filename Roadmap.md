@@ -23,7 +23,7 @@
 - [x] HamFramework/Rx (experimental)
 - [x] HamFramework/MiniScene
 - [x] Graphics::SetTargetFrameRateHz() / GetTargetFrameRateHz()
-- [ ] BlendState
+- [x] BlendState
 - [ ] Ellipse
 
 ---------------------------
