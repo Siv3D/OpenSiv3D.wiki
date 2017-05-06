@@ -11,6 +11,15 @@
 #### 0.2
 - [ ] 2D Graphics
 
+#### 0.1.2
+- [ ] RasterizerState
+- [ ] Line::draw()
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+
 #### 0.1.1
 - [x] Vec2::cross()
 - [x] 2D Sprite up to 4M vertices or 4M indices
