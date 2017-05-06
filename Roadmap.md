@@ -13,7 +13,7 @@
 
 #### 0.1.2
 - [x] RasterizerState
-- [ ] ScissorRect
+- [x] ScissorRect
 - [ ] Line::draw()
 - [ ] Circle::drawFan()
 - [ ] Circle::drawArc()
