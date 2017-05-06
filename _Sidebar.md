@@ -25,6 +25,10 @@
 - [Easing](https://github.com/Siv3D/OpenSiv3D/wiki/Easing)
 - [Graphics](https://github.com/Siv3D/OpenSiv3D/wiki/Graphics)
 
+#### HamFramework
+- [MiniScene](https://github.com/Siv3D/OpenSiv3D/wiki/MiniScene)
+- [Rx](https://github.com/Siv3D/OpenSiv3D/wiki/Rx)
+
 ### Example
 - [Breakout](https://github.com/Siv3D/OpenSiv3D/wiki/Breakout)
 - [Shoot 'em up](https://github.com/Siv3D/OpenSiv3D/wiki/Shoot-'em-up)
