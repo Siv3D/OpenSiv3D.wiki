@@ -23,7 +23,7 @@
 
 ---------------------------
 
-#### 0.1.1
+#### 0.1.1 (6 May 2017)
 - [x] Vec2::cross()
 - [x] 2D Sprite up to 4M vertices or 4M indices
 - [x] More Geometry2D::Intersect()
@@ -41,7 +41,7 @@
 
 ---------------------------
 
-#### 0.1.0
+#### 0.1.0 (26 April 2017)
 - [x] Rect::draw()
 - [x] Triangle::draw()
 - [x] Quad::draw()
@@ -51,7 +51,7 @@
 
 ---------------------------
 
-#### 0.0.9
+#### 0.0.9 (10 April 2017)
 - [x] MessageBox
 - [x] GIF
 - [x] Clipboard
@@ -72,7 +72,7 @@
 - [x] Engine Log (Partial)
 ---------------------------
 
-#### 0.0.8
+#### 0.0.8 (29 March 2017)
 - [x] VS2017 Support
 - [x] Monitor
 - [x] Graphics::SetBackground()
@@ -90,7 +90,7 @@
 
 ---------------------------
 
-#### 0.0.7
+#### 0.0.7 (1 March 2017)
 - [x] JPEG
 - [x] HashMap
 - [x] Cursor (Partial)
@@ -104,7 +104,7 @@
 
 ---------------------------
 
-#### 0.0.6
+#### 0.0.6 (30 January 2017)
 - [x] Drag and Drop
 - [x] Lerp
 - [x] Easing
@@ -121,7 +121,7 @@
 
 ---------------------------
 
-#### 0.0.5
+#### 0.0.5 (14 December 2016)
 - [x] Color
 - [x] HSV
 - [x] Point
@@ -144,7 +144,7 @@
 
 ---------------------------
 
-#### 0.0.4
+#### 0.0.4 (17 May 2016)
 - [x] InfiniteList
 - [x] BigFloat
 - [x] FileSystem (Partial)
@@ -158,7 +158,7 @@
 
 ---------------------------
 
-#### 0.0.3
+#### 0.0.3 (10 May 2016)
 - [x] Date
 - [x] DateTime
 - [x] Timer
