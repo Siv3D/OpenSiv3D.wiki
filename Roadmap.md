@@ -21,6 +21,8 @@
 - [ ] Quad::drawFrame()
 - [ ] Cursor::Clip()
 
+---------------------------
+
 #### 0.1.1
 - [x] Vec2::cross()
 - [x] 2D Sprite up to 4M vertices or 4M indices
