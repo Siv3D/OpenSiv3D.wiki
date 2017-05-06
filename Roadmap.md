@@ -14,9 +14,9 @@
 #### 0.1.2
 - [x] RasterizerState
 - [x] ScissorRect
+- [x] Circle::drawFan()
+- [x] Circle::drawArc()
 - [ ] Line::draw()
-- [ ] Circle::drawFan()
-- [ ] Circle::drawArc()
 - [ ] Triangle::drawFrame()
 - [ ] Quad::drawFrame()
 - [ ] Cursor::Clip()
