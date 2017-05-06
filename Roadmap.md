@@ -12,13 +12,14 @@
 - [ ] 2D Graphics
 
 #### 0.1.2
-- [ ] RasterizerState
+- [x] RasterizerState
+- [ ] ScissorRect
 - [ ] Line::draw()
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Circle::drawFan()
+- [ ] Circle::drawArc()
+- [ ] Triangle::drawFrame()
+- [ ] Quad::drawFrame()
+- [ ] Cursor::Clip()
 
 #### 0.1.1
 - [x] Vec2::cross()
