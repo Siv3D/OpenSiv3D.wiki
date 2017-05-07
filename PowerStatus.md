@@ -47,7 +47,7 @@ enum class BatteryStatus
   <dt>Critical</dt>
   <dd>The battery capacity is less than 5%.</dd>
   <dt>NoBattery</dt>
-  <dd></dd>
+  <dd>No system battery.</dd>
 </dl>
 
 # PowerStatus
