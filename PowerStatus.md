@@ -71,7 +71,7 @@ Retrieves the power status of the system.
   <dt>Return value</dt>
   <dd>The power status of the system.</dd>
   <dt>Remarks</dt>
-  <dd>macOS takes > 0.1ms for retrieving the power status. Thus, an application should not call this function every frame.</dd>
+  <dd>macOS may take > 0.1ms for retrieving the power status. Thus, an application should not call this function every frame.</dd>
 </dl>
 
 🎈 **Example**
