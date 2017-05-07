@@ -36,7 +36,7 @@ struct PowerStatus
 
 # System::GetPowerStatus()
 ```cpp
-PowerStatus GetPowerStatus();
+PowerStatus System::GetPowerStatus();
 ```
 Retrieves the power status of the system.
 <dl>
