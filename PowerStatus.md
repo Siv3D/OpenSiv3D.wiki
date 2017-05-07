@@ -1,5 +1,48 @@
-### System::GetPowerStatus()
+# PowerStatus
+```cpp
+struct PowerStatus
+{
+    ACLineStatus ac = ACLineStatus::Unknown;
+
+    BatteryStatus battery = BatteryStatus::Unknown;
+
+    Optional<int32> batteryLifePercent;
+
+    Optional<int32> batteryLifeTimeSec;
+
+    Optional<int32> batteryTimeToFullChargeSec;
+
+    bool charging = false;
+
+    bool batterySaver = false;
+};
+```
+<dl>
+  <dt>ac</dt>
+  <dd></dd>
+  <dt>battery</dt>
+  <dd></dd>
+  <dt>batteryLifePercent</dt>
+  <dd></dd>
+  <dt>batteryLifeTimeSec</dt>
+  <dd></dd>
+  <dt>batteryTimeToFullChargeSec</dt>
+  <dd></dd>
+  <dt>charging</dt>
+  <dd></dd>
+  <dt>batterySaver</dt>
+  <dd></dd>
+</dl>
+
+# System::GetPowerStatus()
+```cpp
+PowerStatus GetPowerStatus();
+```
 Retrieves the power status of the system.
+<dl>
+  <dt>Return value</dt>
+  <dd>The power status of the system</dd>
+</dl>
 
 ```cpp
 # include <Siv3D.hpp>
