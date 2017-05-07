@@ -24,15 +24,15 @@
 
 ## Vector
 
-|     |     |
-|:---|:---:|
-|Point|     |
-|Float2|     |
-|Vec2|     |
-|Float3|     |
-|Vec3|     |
-|Float4|     |
-|Vec4|     |
+|     | Variables |
+|:---|:---|
+|Point|int32 x, y;|
+|Float2|float x, y;|
+|Vec2|double x, y;|
+|Float3|float x, y, z;|
+|Vec3|double x, y, z;|
+|Float4|float x, y, z, w;|
+|Vec4|double x, y, z, w;|
 
 ## Shape
 
