@@ -126,8 +126,8 @@ void Main()
     while (System::Update())
     {
         //
-        // macOS takes > 0.1ms for System::GetPowerStatus().
-        // should not be called every frame.
+        // macOS may take > 0.1ms for retrieving the power status. 
+        // Thus, an application should not call this function every frame.
         //
         if (System::FrameCount() % 100 == 0)
         {
