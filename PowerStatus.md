@@ -77,15 +77,15 @@ struct PowerStatus
   <dt>battery</dt>
   <dd>The battery charge status.</dd>
   <dt>batteryLifePercent</dt>
-  <dd></dd>
+  <dd>The percentage of power source battery remaining.</dd>
   <dt>batteryLifeTimeSec</dt>
-  <dd></dd>
+  <dd>The current power source battery's estimated time remaining until empty. [sec]</dd>
   <dt>batteryTimeToFullChargeSec</dt>
-  <dd></dd>
+  <dd>The current power source battery's estimated time until fully charged. [sec]</dd>
   <dt>charging</dt>
-  <dd></dd>
+  <dd>The status of battery charging.</dd>
   <dt>batterySaver</dt>
-  <dd></dd>
+  <dd>The status of battery saver.</dd>
 </dl>
 
 # System::GetPowerStatus()
