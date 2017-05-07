@@ -9,6 +9,7 @@ enum class ACLineStatus
     Online,
 };
 ```
+The AC power status.
 <dl>
   <dt>Unknown</dt>
   <dd>Unknown status.</dd>
@@ -35,6 +36,7 @@ enum class BatteryStatus
     NoBattery,
 };
 ```
+The battery charge status.
 <dl>
   <dt>Unknown</dt>
   <dd>Unknown status.</dd>
@@ -71,9 +73,9 @@ struct PowerStatus
 ```
 <dl>
   <dt>ac</dt>
-  <dd></dd>
+  <dd>The AC power status.</dd>
   <dt>battery</dt>
-  <dd></dd>
+  <dd>The battery charge status.</dd>
   <dt>batteryLifePercent</dt>
   <dd></dd>
   <dt>batteryLifeTimeSec</dt>
