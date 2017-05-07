@@ -23,6 +23,8 @@
 - [x] Line::draw()
 - [x] Shape2D
 - [ ] Cursor::ClipClientRect()
+- [ ] System::Exit()
+- [ ] win::PowerStatus
 - [ ] ...
 
 ---------------------------
