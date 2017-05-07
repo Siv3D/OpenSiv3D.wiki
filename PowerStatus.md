@@ -1,3 +1,6 @@
+### System::GetPowerStatus()
+Retrieves the power status of the system.
+
 ```cpp
 # include <Siv3D.hpp>
 
