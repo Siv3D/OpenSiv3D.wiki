@@ -40,6 +40,8 @@ enum class BatteryStatus
   <dd></dd>
   <dt>High</dt>
   <dd></dd>
+  <dt>Middle</dt>
+  <dd></dd>
   <dt>Low</dt>
   <dd></dd>
   <dt>Critical</dt>
@@ -103,7 +105,7 @@ Retrieves the power status of the system.
 void LogPowerStatus()
 {
     const String ac[3] = { L"Unknown", L"Offline", L"Online" };
-    const String bt[5] = { L"Unknown", L"High", L"Low", L"Critical", L"No battery" };
+    const String bt[6] = { L"Unknown", L"High", L"Middle", L"Low", L"Critical", L"No battery" };
     
     PowerStatus status = System::GetPowerStatus();
     
