@@ -21,6 +21,7 @@
 - [x] Triangle::stretched()
 - [x] Quad::stretched()
 - [ ] Line::draw()
+- [ ] Shape2D
 - [ ] Cursor::Clip()
 
 ---------------------------
