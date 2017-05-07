@@ -16,9 +16,11 @@
 - [x] ScissorRect
 - [x] Circle::drawFan()
 - [x] Circle::drawArc()
+- [x] Triangle::drawFrame()
+- [x] Quad::drawFrame()
+- [x] Triangle::stretched()
+- [x] Quad::stretched()
 - [ ] Line::draw()
-- [ ] Triangle::drawFrame()
-- [ ] Quad::drawFrame()
 - [ ] Cursor::Clip()
 
 ---------------------------
