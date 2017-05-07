@@ -25,6 +25,12 @@
 - [x] Cursor::ClipClientRect()
 - [x] PowerStatus
 - [ ] System::Exit()
+- [ ] System::SetExitEvent()
+- [ ] System::GetPreviousEvent()
+- [ ] LineString
+- [ ] Spline
+- [ ] QuadraticBezier
+- [ ] CubicBezier
 - [ ] ...
 
 ---------------------------
