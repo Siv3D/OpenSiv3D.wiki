@@ -22,9 +22,9 @@
 - [x] Quad::stretched()
 - [x] Line::draw()
 - [x] Shape2D
-- [ ] Cursor::ClipClientRect()
+- [x] Cursor::ClipClientRect()
+- [ ] PowerStatus
 - [ ] System::Exit()
-- [ ] win::PowerStatus
 - [ ] ...
 
 ---------------------------
