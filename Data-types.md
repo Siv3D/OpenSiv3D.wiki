@@ -54,9 +54,9 @@
 
 |     |     |
 |:---|:---:|
-|Color|     |
-|ColorF|     |
-|HSV|     |
+|Color|uint32 r : 8, g : 8, b : 8, a : 8;|
+|ColorF|double r, g, b, a;|
+|HSV|double h, s, v, a;|
 
 
 
