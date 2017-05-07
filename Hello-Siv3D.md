@@ -28,7 +28,8 @@ void Main()
 ```
 
 ## Writing to the console output window
-✅ `Log <<` prints text and value to the console output window of your IDE 
+✅ `Log <<` prints text and value to the console output window of your IDE  
+⚠️ On Visual Studio, console output window will not be activated for `Start Without Debugging`, but `Start Debugging`.
 
 ```cpp
 # include <Siv3D.hpp>
