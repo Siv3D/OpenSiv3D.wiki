@@ -142,8 +142,7 @@ void LogPowerStatus()
         Log << L"-- min to full charge";
     }
     
-    Log << L"charging: " << status.charging;
-    
+    Log << L"charging: " << status.charging;  
     Log << L"batterySaver: " << status.batterySaver;
 }
 
