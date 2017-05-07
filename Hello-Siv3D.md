@@ -12,7 +12,7 @@ void Main()
 
 ## Running a main loop
 ✅ `while (System::Update())` keeps looping until the window is closed or Esc key is pressed  
-✅ The main loop runs at 60 FPS (frames per second)  
+✅ The main loop runs with the same frequency as your display (at 60, 120 or 144 frames per second usually)  
 
 ```cpp
 # include <Siv3D.hpp>
