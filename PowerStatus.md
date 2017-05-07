@@ -9,6 +9,14 @@ enum class ACLineStatus
     Online,
 };
 ```
+<dl>
+  <dt>Unknown</dt>
+  <dd></dd>
+  <dt>Offline</dt>
+  <dd></dd>
+  <dt>Online</dt>
+  <dd></dd>
+</dl>
 
 # BatteryStatus
 ```cpp
@@ -25,6 +33,18 @@ enum class BatteryStatus
     NoBattery,
 };
 ```
+<dl>
+  <dt>Unknown</dt>
+  <dd></dd>
+  <dt>High</dt>
+  <dd></dd>
+  <dt>Low</dt>
+  <dd></dd>
+  <dt>Critical</dt>
+  <dd></dd>
+  <dt>NoBattery</dt>
+  <dd></dd>
+</dl>
 
 # PowerStatus
 ```cpp
