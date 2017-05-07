@@ -41,7 +41,7 @@ PowerStatus System::GetPowerStatus();
 Retrieves the power status of the system.
 <dl>
   <dt>Return value</dt>
-  <dd>The power status of the system</dd>
+  <dd>The power status of the system.</dd>
 </dl>
 
 🎈 **Example**
