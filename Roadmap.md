@@ -20,7 +20,7 @@
 - [x] Quad::drawFrame()
 - [x] Triangle::stretched()
 - [x] Quad::stretched()
-- [ ] Line::draw()
+- [x] Line::draw()
 - [ ] Shape2D
 - [ ] Cursor::Clip()
 
