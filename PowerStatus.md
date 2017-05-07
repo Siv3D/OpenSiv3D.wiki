@@ -26,6 +26,8 @@ enum class BatteryStatus
     
     High,
     
+    Middle,
+
     Low,
     
     Critical,
