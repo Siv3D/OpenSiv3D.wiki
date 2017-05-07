@@ -1,3 +1,31 @@
+# ACLineStatus
+```cpp
+enum class ACLineStatus
+{
+    Unknown,
+    
+    Offline,
+    
+    Online,
+};
+```
+
+# BatteryStatus
+```cpp
+enum class BatteryStatus
+{
+    Unknown,
+    
+    High,
+    
+    Low,
+    
+    Critical,
+    
+    NoBattery,
+};
+```
+
 # PowerStatus
 ```cpp
 struct PowerStatus
