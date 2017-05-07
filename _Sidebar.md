@@ -22,6 +22,7 @@
 
 ### Documentation
 - [Data types](https://github.com/Siv3D/OpenSiv3D/wiki/Data-types)
+- [System](https://github.com/Siv3D/OpenSiv3D/wiki/System)
 - [Easing](https://github.com/Siv3D/OpenSiv3D/wiki/Easing)
 - [Graphics](https://github.com/Siv3D/OpenSiv3D/wiki/Graphics)
 - [PowerStatus](https://github.com/Siv3D/OpenSiv3D/wiki/PowerStatus)
