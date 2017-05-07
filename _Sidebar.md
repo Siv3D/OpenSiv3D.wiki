@@ -24,6 +24,7 @@
 - [Data types](https://github.com/Siv3D/OpenSiv3D/wiki/Data-types)
 - [Easing](https://github.com/Siv3D/OpenSiv3D/wiki/Easing)
 - [Graphics](https://github.com/Siv3D/OpenSiv3D/wiki/Graphics)
+- [PowerStatus](https://github.com/Siv3D/OpenSiv3D/wiki/PowerStatus)
 
 #### HamFramework
 - [MiniScene](https://github.com/Siv3D/OpenSiv3D/wiki/MiniScene)
