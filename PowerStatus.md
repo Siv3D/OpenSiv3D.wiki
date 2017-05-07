@@ -44,6 +44,7 @@ Retrieves the power status of the system.
   <dd>The power status of the system</dd>
 </dl>
 
+🎈 **Example**
 ```cpp
 # include <Siv3D.hpp>
 
