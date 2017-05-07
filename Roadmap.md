@@ -22,7 +22,8 @@
 - [x] Quad::stretched()
 - [x] Line::draw()
 - [x] Shape2D
-- [ ] Cursor::Clip()
+- [ ] Cursor::ClipClientRect()
+- [ ] ...
 
 ---------------------------
 
