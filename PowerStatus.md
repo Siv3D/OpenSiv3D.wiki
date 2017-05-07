@@ -11,11 +11,11 @@ enum class ACLineStatus
 ```
 <dl>
   <dt>Unknown</dt>
-  <dd></dd>
+  <dd>Unknown status.</dd>
   <dt>Offline</dt>
-  <dd></dd>
+  <dd>The system is not connected to AC power.</dd>
   <dt>Online</dt>
-  <dd></dd>
+  <dd>The system is connected to AC power.</dd>
 </dl>
 
 # BatteryStatus
@@ -37,15 +37,15 @@ enum class BatteryStatus
 ```
 <dl>
   <dt>Unknown</dt>
-  <dd></dd>
+  <dd>Unknown status.</dd>
   <dt>High</dt>
-  <dd></dd>
+  <dd>The battery capacity is more than 67%.</dd>
   <dt>Middle</dt>
-  <dd></dd>
+  <dd>The battery capacity is between 34% and 66%.</dd>
   <dt>Low</dt>
-  <dd></dd>
+  <dd>The battery capacity is between 6% and 33%.</dd>
   <dt>Critical</dt>
-  <dd></dd>
+  <dd>The battery capacity is less than 5%.</dd>
   <dt>NoBattery</dt>
   <dd></dd>
 </dl>
