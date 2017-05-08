@@ -24,9 +24,9 @@
 - [x] Shape2D
 - [x] Cursor::ClipClientRect()
 - [x] PowerStatus
-- [ ] System::Exit()
-- [ ] System::SetExitEvent()
-- [ ] System::GetPreviousEvent()
+- [x] System::Exit()
+- [x] System::SetExitEvent()
+- [x] System::GetPreviousEvent()
 - [ ] LineString
 - [ ] Spline
 - [ ] QuadraticBezier
