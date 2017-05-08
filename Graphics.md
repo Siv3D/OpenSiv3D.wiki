@@ -35,8 +35,7 @@ void Main()
 
 void Main()
 {
-    const Array<Circle> circles(20, Arg::generator = []()
-    {
+    const Array<Circle> circles(20, Arg::generator = [](){
         return Circle(RandomVec2(320, 240), 40);
     });
 
