@@ -10,9 +10,13 @@
 
 #### 0.2
 - [ ] 2D Graphics
+
+#### 0.1.3
 - [ ] Spline
 - [ ] QuadraticBezier
 - [ ] CubicBezier
+- [ ] RoundRect
+- [ ] ...
 
 #### 0.1.2
 - [x] RasterizerState
