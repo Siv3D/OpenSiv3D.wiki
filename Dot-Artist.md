@@ -34,34 +34,34 @@ void Main()
 
 void Main()
 {
-	const int32 dotSize = 40;
+    const int32 dotSize = 40;
 
-	Grid<int32> dots(Window::Size() / dotSize);
+    Grid<int32> dots(Window::Size() / dotSize);
 
-	const Array<Color> colors = {
-		Palette::White, HSV(0), HSV(40), HSV(80), HSV(120), HSV(160),
-		HSV(200), HSV(240), HSV(280), HSV(320), Palette::Gray, Palette::Black,
-	};
+    const Array<Color> colors = {
+        Palette::White, HSV(0), HSV(40), HSV(80), HSV(120), HSV(160),
+        HSV(200), HSV(240), HSV(280), HSV(320), Palette::Gray, Palette::Black,
+    };
 
-	Graphics::SetBackground(ColorF(0.9));
+    Graphics::SetBackground(ColorF(0.9));
 
-	while (System::Update())
-	{
-		for (auto p : step(dots.size()))
-		{
-			const Rect rect(p * dotSize, dotSize);
+    while (System::Update())
+    {
+        for (auto p : step(dots.size()))
+        {
+            const Rect rect(p * dotSize, dotSize);
 
-			if (rect.leftClicked())
-			{
-				++dots[p] %= colors.size();
-			}
-			else if (rect.rightClicked())
-			{
-				dots[p] = 0;
-			}
+            if (rect.leftClicked())
+            {
+                ++dots[p] %= colors.size();
+            }
+            else if (rect.rightClicked())
+            {
+                dots[p] = 0;
+            }
 
-			rect.stretched(-1).draw(colors[dots[p]]);
-		}
-	}
+            rect.stretched(-1).draw(colors[dots[p]]);
+        }
+    }
 }
 ```
