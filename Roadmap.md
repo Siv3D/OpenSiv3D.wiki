@@ -29,7 +29,7 @@
 - [x] System::GetPreviousEvent()
 - [x] Texture (partial)
 - [x] Texture::draw() (partial)
-- [ ] LineString
+- [x] LineString
 - [ ] Spline
 - [ ] QuadraticBezier
 - [ ] CubicBezier
