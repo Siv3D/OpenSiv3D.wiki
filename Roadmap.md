@@ -33,7 +33,6 @@
 - [ ] Spline
 - [ ] QuadraticBezier
 - [ ] CubicBezier
-- [ ] ...
 
 ---------------------------
 
