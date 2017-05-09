@@ -55,14 +55,6 @@ void Main()
     }
 }
 ```
-<blockquote>
-Hello, Siv3D!<br>
-1 + 1 = 2<br>
-(12.3,45.6)<br>
-(100,200,500,300)<br>
-2017/4/23 15:30:14<br>
-{1,2,3,4,5,6,7,8,9,10}<br>
-</blockquote>
 
 # 2D coordinate system
 <img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/window-coord.png?raw=true" width="676" height="529">
