@@ -62,7 +62,7 @@ Hello, Siv3D!<br>
 </blockquote>
 
 # 2D coordinate system
-<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/window-coord.png?raw=true" width="682" height="552">
+<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/window-coord.png?raw=true" width="676" height="529">
 
 ```cpp
 # include <Siv3D.hpp>
