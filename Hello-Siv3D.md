@@ -1,4 +1,4 @@
-## The smallest Siv3D code
+# The smallest Siv3D code
 No window will be shown and the application exits immediately.
 ```cpp
 # include <Siv3D.hpp>
@@ -9,7 +9,7 @@ void Main()
 }
 ```
 
-## Running a main loop
+# Running a main loop
 <img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/main-loop.png?raw=true" width="642" height="512">
 
 `while (System::Update())` keeps looping until the window is closed or Esc key is pressed. The main loop runs with the same frequency as your monitor. 60, 120 or 144 FPS (frames per second) usually. FPS can be adjusted by calling `Graphics::SetTargetFrameRateHz()`.
@@ -26,7 +26,7 @@ void Main()
 }
 ```
 
-## Writing to the console output window
+# Writing to the console output window
 `Log <<` prints text and value to the console output window of your IDE. On Visual Studio, console output window will not be activated for `Start Without Debugging`, but `Start Debugging`.
 
 ```cpp
@@ -61,7 +61,7 @@ Hello, Siv3D!<br>
 {1,2,3,4,5,6,7,8,9,10}<br>
 </blockquote>
 
-## 2D coordinate system
+# 2D coordinate system
 
 ```cpp
 # include <Siv3D.hpp>
@@ -75,7 +75,7 @@ void Main()
 }
 ```
 
-## Moving a circle
+# Moving a circle
 
 ```cpp
 # include <Siv3D.hpp>
@@ -91,7 +91,7 @@ void Main()
 }
 ```
 
-## Coloring the world
+# Coloring the world
 
 ```cpp
 # include <Siv3D.hpp>
