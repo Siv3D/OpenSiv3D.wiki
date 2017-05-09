@@ -20,7 +20,7 @@ void Main()
             // if succeeded
             if (tmp)
             {
-                // set new texture
+                // set the new texture
                 texture = tmp;
 
                 // resize the window to be the same size as the texture
