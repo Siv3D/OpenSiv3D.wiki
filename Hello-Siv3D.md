@@ -10,7 +10,7 @@ void Main()
 ```
 
 # Running a main loop
-<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/main-loop.png?raw=true" width="642" height="512">
+<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/main-loop.png?raw=true" width="644" height="513">
 
 `while (System::Update())` keeps looping until the window is closed or Esc key is pressed. The main loop runs with the same frequency as your monitor. 60, 120 or 144 FPS (frames per second) usually. FPS can be adjusted by calling `Graphics::SetTargetFrameRateHz()`.
 
@@ -27,6 +27,8 @@ void Main()
 ```
 
 # Writing to the console output window
+<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/log-vs.png?raw=true" width="360" height="300">
+
 `Log <<` prints text and value to the console output window of your IDE. On Visual Studio, console output window will not be activated for `Start Without Debugging`, but `Start Debugging`.
 
 ```cpp
