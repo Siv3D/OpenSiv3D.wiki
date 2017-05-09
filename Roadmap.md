@@ -27,6 +27,8 @@
 - [x] System::Exit()
 - [x] System::SetExitEvent()
 - [x] System::GetPreviousEvent()
+- [x] Texture (partial)
+- [x] Texture::draw() (partial)
 - [ ] LineString
 - [ ] Spline
 - [ ] QuadraticBezier
