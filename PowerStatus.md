@@ -47,7 +47,7 @@ The battery charge status.
   <dt>Low</dt>
   <dd>The battery capacity is between 6% and 33%.</dd>
   <dt>Critical</dt>
-  <dd>The battery capacity is less than 5%.</dd>
+  <dd>The battery capacity is 5% or less.</dd>
   <dt>NoBattery</dt>
   <dd>No system battery.</dd>
 </dl>
