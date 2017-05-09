@@ -12,6 +12,7 @@
 - [ ] 2D Graphics
 
 #### 0.1.3
+- [ ] SamplerState
 - [ ] Spline
 - [ ] QuadraticBezier
 - [ ] CubicBezier
