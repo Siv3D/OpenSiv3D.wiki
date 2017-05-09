@@ -27,7 +27,8 @@ void Main()
 ```
 
 # Writing to the console output window
-<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/log-vs.png?raw=true" width="360" height="300">
+<table><tr><th>Visual Studio</th><th>Xcode</th></tr>
+<tr><td><img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/log-vs.png?raw=true" width="320" height="300"></td><td>...</td></tr></table>
 
 `Log <<` prints text and value to the console output window of your IDE. On Visual Studio, console output window will not be activated for `Start Without Debugging`, but `Start Debugging`.
 
