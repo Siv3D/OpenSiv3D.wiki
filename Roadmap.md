@@ -36,7 +36,7 @@
 - [x] System::SetExitEvent()
 - [x] System::GetPreviousEvent()
 - [x] Texture (partial)
-- [ ] Texture::draw() (partial)
+- [x] Texture::draw() (partial)
 - [x] LineString
 
 ---------------------------
