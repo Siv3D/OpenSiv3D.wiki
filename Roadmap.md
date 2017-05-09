@@ -10,6 +10,9 @@
 
 #### 0.2
 - [ ] 2D Graphics
+- [ ] Spline
+- [ ] QuadraticBezier
+- [ ] CubicBezier
 
 #### 0.1.2
 - [x] RasterizerState
@@ -28,11 +31,8 @@
 - [x] System::SetExitEvent()
 - [x] System::GetPreviousEvent()
 - [x] Texture (partial)
-- [x] Texture::draw() (partial)
+- [ ] Texture::draw() (partial)
 - [x] LineString
-- [ ] Spline
-- [ ] QuadraticBezier
-- [ ] CubicBezier
 
 ---------------------------
 
