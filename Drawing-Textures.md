@@ -1,4 +1,6 @@
 # 🖼 Drawing a texture
+<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/draw-a-texture.gif?raw=true" width="640" height="480">
+
 ```cpp
 # include <Siv3D.hpp>
 
