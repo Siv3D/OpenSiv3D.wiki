@@ -11,3 +11,34 @@ void Main()
 	}
 }
 ```
+
+# Drawing a rectangle
+```cpp
+
+```
+
+# Drawing a line segment 
+```cpp
+
+```
+
+# Drawing a triangle
+```cpp
+
+```
+
+# Drawing a quadrilateral 
+```cpp
+
+```
+
+# Drawing a rounded rectangle 
+```cpp
+
+```
+
+# Drawing a polygon 
+```cpp
+
+```
+
