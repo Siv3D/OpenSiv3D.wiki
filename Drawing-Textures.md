@@ -5,7 +5,7 @@
 void Main()
 {
     // create a texture from the image file
-    const Texture texture(L"Example/Windmill.png");
+    const Texture texture(L"example/windmill.png");
 
     while (System::Update())
     {
