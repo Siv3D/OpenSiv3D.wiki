@@ -1,4 +1,4 @@
-# Drawing a texture
+# 🖼 Drawing a texture
 ```cpp
 # include <Siv3D.hpp>
 
