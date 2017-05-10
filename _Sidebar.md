@@ -19,7 +19,7 @@
 ### Tutorial
 1. [Hello Siv3D](https://github.com/Siv3D/OpenSiv3D/wiki/Hello-Siv3D)
 1. [Drawing Shapes](https://github.com/Siv3D/OpenSiv3D/wiki/Drawing-Shapes)
-1. Drawing Textures
+1. [Drawing Textures](https://github.com/Siv3D/OpenSiv3D/wiki/Drawing-Textures)
 1. Fonts and Text
 1. String and Format
 1. Keyboard Input
