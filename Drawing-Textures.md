@@ -1,0 +1,4 @@
+# Drawing a texture
+```cpp
+
+```
