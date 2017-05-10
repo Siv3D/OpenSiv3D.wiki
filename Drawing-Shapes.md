@@ -32,13 +32,7 @@ void Main()
 
 ```
 
-# Drawing a rounded rectangle 
+# Drawing colored shapes
 ```cpp
 
 ```
-
-# Drawing a polygon 
-```cpp
-
-```
-
