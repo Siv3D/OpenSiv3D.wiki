@@ -1,1 +1,1 @@
-Siv!
+**OpenSiv3D** is distributed under the MIT License.
