@@ -1,4 +1,4 @@
-<img alt="Breakout" src="https://github.com/Siv3D/Reference-JP/blob/master/resource/sample/Breakout/Breakout.gif" width="640" height="480">  
+<img src="https://github.com/Siv3D/File/blob/master/doc/example/breakout.gif?raw=true" width="640" height="480">  
 
 ```cpp
 # include <Siv3D.hpp>
