@@ -1,4 +1,6 @@
 ## Monochrome
+<img src="https://github.com/Siv3D/File/blob/master/doc/exmaple/dot-artist-mono.png?raw=true" width="640" height="480">
+
 ```cpp
 # include <Siv3D.hpp>
 
