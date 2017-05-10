@@ -18,12 +18,12 @@
 
 ### Tutorial
 1. [Hello Siv3D](https://github.com/Siv3D/OpenSiv3D/wiki/Hello-Siv3D)
-1. [Drawing shapes](https://github.com/Siv3D/OpenSiv3D/wiki/Drawing-shapes)
-1. Drawing a texture
-1. Drawing text
-1. String and format
-1. Keyboard input
-1. Mouse input
+1. [Drawing Shapes](https://github.com/Siv3D/OpenSiv3D/wiki/Drawing-Shapes)
+1. Drawing Textures
+1. Fonts and Text
+1. String and Format
+1. Keyboard Input
+1. Mouse Input
 1. ...
 
 ### Documentation
