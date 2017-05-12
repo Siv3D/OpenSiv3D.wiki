@@ -44,17 +44,29 @@ enum class MessageBoxSelection
 
 # System::ShowMessageBox()
 ```cpp
-MessageBoxSelection ShowMessageBox(const String& title, const String& text,
-    MessageBoxStyle style, MessageBoxButtons buttons = MessageBoxButtons::OK);
+MessageBoxSelection ShowMessageBox(
+    const String& title,
+    const String& text,
+    MessageBoxStyle style,
+    MessageBoxButtons buttons = MessageBoxButtons::OK
+);
 
-MessageBoxSelection ShowMessageBox(const String& title, const String& text,
-    MessageBoxButtons buttons = MessageBoxButtons::OK);
+MessageBoxSelection ShowMessageBox(
+    const String& title,
+    const String& text,
+    MessageBoxButtons buttons = MessageBoxButtons::OK
+);
 
-MessageBoxSelection ShowMessageBox(const String& text,
-    MessageBoxStyle style, MessageBoxButtons buttons = MessageBoxButtons::OK);
+MessageBoxSelection ShowMessageBox(
+    const String& text,
+    MessageBoxStyle style,
+    MessageBoxButtons buttons = MessageBoxButtons::OK
+);
 
-MessageBoxSelection ShowMessageBox(const String& text,
-    MessageBoxButtons buttons = MessageBoxButtons::OK);
+MessageBoxSelection ShowMessageBox(
+    const String& text,
+    MessageBoxButtons buttons = MessageBoxButtons::OK
+);
 ```
 
 
