@@ -38,6 +38,14 @@ enum class MessageBoxButtons
     YesNo,
 };
 ```
+<dl>
+  <dt>OK</dt>
+  <dd></dd>
+  <dt>OKCancel</dt>
+  <dd></dd>
+  <dt>YesNo</dt>
+  <dd></dd>
+</dl>
 
 # MessageBoxSelection
 ```cpp
@@ -54,6 +62,18 @@ enum class MessageBoxSelection
     None
 };
 ```
+<dl>
+  <dt>OK</dt>
+  <dd></dd>
+  <dt>Cancel</dt>
+  <dd></dd>
+  <dt>Yes</dt>
+  <dd></dd>
+  <dt>No</dt>
+  <dd></dd>
+  <dt>None</dt>
+  <dd></dd>
+</dl>
 
 # System::ShowMessageBox()
 ```cpp
@@ -81,6 +101,19 @@ MessageBoxSelection ShowMessageBox(
     MessageBoxButtons buttons = MessageBoxButtons::OK
 );
 ```
+### Parameters
+<dl>
+  <dt>title</dt>
+  <dd></dd>
+  <dt>text</dt>
+  <dd></dd>
+  <dt>style</dt>
+  <dd></dd>
+  <dt>buttons</dt>
+  <dd></dd>
+</dl>
+
+### Return value
 
 
 
