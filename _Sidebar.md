@@ -31,6 +31,7 @@
 - [System](https://github.com/Siv3D/OpenSiv3D/wiki/System)
 - [Easing](https://github.com/Siv3D/OpenSiv3D/wiki/Easing)
 - [Graphics](https://github.com/Siv3D/OpenSiv3D/wiki/Graphics)
+- [MessageBox](https://github.com/Siv3D/OpenSiv3D/wiki/MessageBox)
 - [PowerStatus](https://github.com/Siv3D/OpenSiv3D/wiki/PowerStatus)
 
 #### HamFramework
