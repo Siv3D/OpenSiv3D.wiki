@@ -101,16 +101,17 @@ MessageBoxSelection ShowMessageBox(
     MessageBoxButtons buttons = MessageBoxButtons::OK
 );
 ```
+Displays a modal message box.
 ### Parameters
 <dl>
   <dt>title</dt>
-  <dd></dd>
+  <dd>The title of the message box.</dd>
   <dt>text</dt>
-  <dd></dd>
+  <dd>The message to be displayed.</dd>
   <dt>style</dt>
-  <dd></dd>
+  <dd>The style of the message box.</dd>
   <dt>buttons</dt>
-  <dd></dd>
+  <dd>The buttons displayed in the message box.</dd>
 </dl>
 
 ### Return value
