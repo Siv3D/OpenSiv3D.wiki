@@ -13,6 +13,19 @@ enum class MessageBoxStyle
     Question,
 };
 ```
+The style of the message box.
+<dl>
+  <dt>Default</dt>
+  <dd></dd>
+  <dt>Info</dt>
+  <dd></dd>
+  <dt>Warning</dt>
+  <dd></dd>
+  <dt>Error</dt>
+  <dd></dd>
+  <dt>Question</dt>
+  <dd></dd>
+</dl>
 
 # MessageBoxButtons
 ```cpp
