@@ -14,6 +14,7 @@
 #### 0.1.3
 - [x] Mipmap
 - [x] SamplerState
+- [x] LineStyle
 - [ ] Spline
 - [ ] QuadraticBezier
 - [ ] CubicBezier
