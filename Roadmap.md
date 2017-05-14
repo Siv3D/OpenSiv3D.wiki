@@ -11,7 +11,7 @@
 #### 0.2
 - [ ] 2D Graphics
 
-#### 0.1.3
+#### 0.1.3 (10 May 2017)
 - [x] Mipmap
 - [x] SamplerState
 - [x] LineStyle
