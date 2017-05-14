@@ -15,6 +15,8 @@
 - [x] Mipmap
 - [x] SamplerState
 - [x] LineStyle
+- [x] HalfFloat
+- [x] TexturedQuad
 - [ ] Spline
 - [ ] QuadraticBezier
 - [ ] CubicBezier
