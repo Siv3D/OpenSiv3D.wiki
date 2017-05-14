@@ -21,11 +21,10 @@
 - [x] QuadraticBezier
 - [x] CubicBezier
 - [x] Sprite
-- [ ] DynamicTexture
 - [ ] RoundRect
 - [ ] Circle::drawShadow()
 - [ ] Rect::drawShadow()
-- [ ] ...
+- [ ] DynamicTexture
 
 ---------------------------
 
