@@ -11,7 +11,7 @@
 #### 0.2
 - [ ] 2D Graphics
 
-#### 0.1.3 (10 May 2017)
+#### 0.1.3
 - [x] Mipmap
 - [x] SamplerState
 - [x] LineStyle
@@ -23,7 +23,7 @@
 
 ---------------------------
 
-#### 0.1.2
+#### 0.1.2 (10 May 2017)
 - [x] RasterizerState
 - [x] ScissorRect
 - [x] Circle::drawFan()
