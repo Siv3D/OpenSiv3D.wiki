@@ -13,7 +13,7 @@
 
 #### 0.1.3
 - [x] Mipmap
-- [ ] SamplerState
+- [x] SamplerState
 - [ ] Spline
 - [ ] QuadraticBezier
 - [ ] CubicBezier
