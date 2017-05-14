@@ -17,9 +17,11 @@
 - [x] LineStyle
 - [x] HalfFloat
 - [x] TexturedQuad
-- [ ] Spline
-- [ ] QuadraticBezier
-- [ ] CubicBezier
+- [x] Spline
+- [x] QuadraticBezier
+- [x] CubicBezier
+- [ ] Sprite
+- [ ] DynamicTexture
 - [ ] RoundRect
 - [ ] ...
 
