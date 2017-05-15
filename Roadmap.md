@@ -22,7 +22,7 @@
 - [x] CubicBezier
 - [x] Sprite
 - [x] RoundRect
-- [ ] DynamicTexture
+- [x] DynamicTexture (partial)
 - [ ] Circle::drawShadow()
 - [ ] Rect::drawShadow()
 
