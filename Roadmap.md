@@ -23,6 +23,7 @@
 - [x] Sprite
 - [x] RoundRect
 - [x] DynamicTexture (partial)
+- [x] Font (partial)
 - [ ] Circle::drawShadow()
 - [ ] Rect::drawShadow()
 
