@@ -24,6 +24,7 @@
 - [x] RoundRect
 - [x] DynamicTexture (partial)
 - [x] Font (partial)
+- [x] Emoji
 - [ ] Circle::drawShadow()
 - [ ] Rect::drawShadow()
 
