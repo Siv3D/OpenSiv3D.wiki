@@ -11,6 +11,11 @@
 #### 0.2
 - [ ] 2D Graphics
 
+#### 0.1.4
+- [ ] Circle::drawShadow()
+- [ ] Rect::drawShadow()
+- [ ] Print() / Println()
+
 #### 0.1.3
 - [x] Mipmap
 - [x] SamplerState
@@ -25,8 +30,6 @@
 - [x] DynamicTexture (partial)
 - [x] Font (partial)
 - [x] Emoji
-- [ ] Circle::drawShadow()
-- [ ] Rect::drawShadow()
 
 ---------------------------
 
