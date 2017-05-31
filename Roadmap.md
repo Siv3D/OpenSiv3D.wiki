@@ -32,6 +32,7 @@
 - [x] DynamicTexture (partial)
 - [x] Font (partial)
 - [x] Emoji
+- [x] More Geometry2D::Intersect()
 
 ---------------------------
 
