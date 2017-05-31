@@ -12,9 +12,11 @@
 - [ ] 2D Graphics
 
 #### 0.1.4
+- [ ] RoundRect::draw()
 - [ ] Circle::drawShadow()
 - [ ] Rect::drawShadow()
 - [ ] Print() / Println()
+- [ ] PutText()
 
 #### 0.1.3
 - [x] Mipmap
