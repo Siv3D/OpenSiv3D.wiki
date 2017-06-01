@@ -14,6 +14,7 @@
 #### 0.1.4
 - [x] CursorStyle
 - [x] TexturedCircle
+- [x] DrawableString::draw(RectF) 
 - [ ] RoundRect::draw()
 - [ ] TexturedRoundRect
 - [ ] Circle::drawShadow()
