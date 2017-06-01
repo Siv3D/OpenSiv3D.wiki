@@ -12,8 +12,10 @@
 - [ ] 2D Graphics
 
 #### 0.1.4
-- [ ] CursorStyle
+- [x] CursorStyle
+- [ ] TexturedCircle
 - [ ] RoundRect::draw()
+- [ ] TexturedRoundRect
 - [ ] Circle::drawShadow()
 - [ ] Rect::drawShadow()
 - [ ] Print() / Println()
