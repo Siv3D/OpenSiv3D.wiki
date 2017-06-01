@@ -12,6 +12,7 @@
 - [ ] 2D Graphics
 
 #### 0.1.4
+- [ ] CursorStyle
 - [ ] RoundRect::draw()
 - [ ] Circle::drawShadow()
 - [ ] Rect::drawShadow()
