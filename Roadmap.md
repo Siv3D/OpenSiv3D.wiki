@@ -13,7 +13,7 @@
 
 #### 0.1.4
 - [x] CursorStyle
-- [ ] TexturedCircle
+- [x] TexturedCircle
 - [ ] RoundRect::draw()
 - [ ] TexturedRoundRect
 - [ ] Circle::drawShadow()
