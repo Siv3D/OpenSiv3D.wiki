@@ -18,7 +18,9 @@
 - [ ] Print() / Println()
 - [ ] PutText()
 
-#### 0.1.3
+---------------------------
+
+#### 0.1.3 (1 June 2017)
 - [x] Mipmap
 - [x] SamplerState
 - [x] LineStyle
