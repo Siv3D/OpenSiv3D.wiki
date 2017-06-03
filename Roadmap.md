@@ -28,7 +28,7 @@
 - [x] Rect::drawShadow()
 - [x] RoundRect::draw()
 - [x] TexturedRoundRect
-- [ ] RoundRect::drawShadow()
+- [x] RoundRect::drawShadow()
 - [ ] Print() / Println()
 - [ ] PutText()
 - [ ] TransformBlock2D
