@@ -1,15 +1,24 @@
-#### 0.5
+#### 0.4
 - [ ] 3D Graphics
 
-#### 0.4
-- [ ] GUI
-
 #### 0.3
-- [ ] Gamepad
 - [ ] Sound
 
 #### 0.2
 - [ ] 2D Graphics
+- [ ] XInput
+- [ ] Gamepad
+- [ ] Kinect v2
+- [ ] GUI
+
+#### 0.1.5
+- [ ] Polygon
+- [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
+- [ ] Camera2D
+- [ ] Point::paint() / Point::overPaint()
+- [ ] Rect::paint() / Rect::overPaint()
+- [ ] Line::paint() / Line::overPaint()
+- [ ] SDFFont
 
 #### 0.1.4
 - [x] CursorStyle
