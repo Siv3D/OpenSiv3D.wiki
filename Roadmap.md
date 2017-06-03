@@ -15,10 +15,11 @@
 - [x] CursorStyle
 - [x] TexturedCircle
 - [x] DrawableText::draw(RectF) 
-- [ ] RoundRect::draw()
+- [x] Circle::drawShadow()
+- [x] Rect::drawShadow()
+- [x] RoundRect::draw()
 - [ ] TexturedRoundRect
-- [ ] Circle::drawShadow()
-- [ ] Rect::drawShadow()
+- [x] RoundRect::drawShadow()
 - [ ] Print() / Println()
 - [ ] PutText()
 
