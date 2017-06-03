@@ -19,7 +19,7 @@
 - [x] Rect::drawShadow()
 - [x] RoundRect::draw()
 - [ ] TexturedRoundRect
-- [x] RoundRect::drawShadow()
+- [ ] RoundRect::drawShadow()
 - [ ] Print() / Println()
 - [ ] PutText()
 
