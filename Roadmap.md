@@ -13,12 +13,14 @@
 
 #### 0.1.5
 - [ ] Polygon
+- [ ] TransformBlock2D
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Camera2D
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
 - [ ] SDFFont
+- [ ] PutText()
 
 #### 0.1.4
 - [x] CursorStyle
@@ -29,9 +31,9 @@
 - [x] RoundRect::draw()
 - [x] TexturedRoundRect
 - [x] RoundRect::drawShadow()
-- [ ] Print() / Println()
-- [ ] PutText()
-- [ ] TransformBlock2D
+- [x] Print() / Println()
+- [x] Icon
+- [ ] ...
 
 ---------------------------
 
