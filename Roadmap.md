@@ -22,7 +22,9 @@
 - [ ] SDFFont
 - [ ] PutText()
 
-#### 0.1.4
+---------------------------
+
+#### 0.1.4 (6 June 2017)
 - [x] CursorStyle
 - [x] TexturedCircle
 - [x] DrawableText::draw(RectF) 
