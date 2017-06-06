@@ -1,6 +1,6 @@
 | Name           | Date       | Requirements                  |
 |:---------------|:-----------|:------------------------------|
-| <a href="http://siv3d.jp/downloads/Siv3D/siv3d_v0.1.3_macOS.zip">**OpenSiv3D v0.1.3 Project Template**</a> | 1 June 2017 | 🔹 macOS Sierra v10.12 or newer<br>🔹 Xcode 8.3 or newer |
+| <a href="http://siv3d.jp/downloads/Siv3D/siv3d_v0.1.4_macOS.zip">**OpenSiv3D v0.1.4 Project Template**</a> | 6 June 2017 | 🔹 macOS Sierra v10.12 or newer<br>🔹 Xcode 8.3 or newer |
 
 ## 1. Copying OpenSiv3D Project Template
 - Download **OpenSiv3D Project Template**.
