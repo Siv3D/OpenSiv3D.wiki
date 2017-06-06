@@ -85,8 +85,6 @@ void Main()
 }
 ```
 
-
-
 # 📐  2D coordinate system
 <img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/window-coord.png?raw=true" width="676" height="529">
 
@@ -97,7 +95,9 @@ void Main()
 {
     while (System::Update())
     {
-        Window::SetTitle(Cursor::Pos());
+        ClearPrint();
+
+        Print << Cursor::Pos();
     }
 }
 ```
@@ -111,8 +111,6 @@ void Main()
 {
     while (System::Update())
     {
-        Window::SetTitle(Cursor::Pos());
-
         Circle(Cursor::Pos(), 40).draw();
     }
 }
