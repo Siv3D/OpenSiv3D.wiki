@@ -56,6 +56,36 @@ void Main()
 }
 ```
 
+# 📜 Writing to the application window
+<img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/print.png?raw=true" width="640" height="480">
+`Print <<` prints text and value to the application window.
+
+```cpp
+# include <Siv3D.hpp>
+
+void Main()
+{
+    Print << L"Hello, Siv3D!";
+
+    Print << L"1 + 1 = " << (1 + 1);
+
+    Print << Vec2(12.3, 45.6);
+
+    Print << Rect(100, 200, 500, 300);
+
+    Print << DateTime::Now();
+
+    Print << Range(1, 10);
+
+    while (System::Update())
+    {
+
+    }
+}
+```
+
+
+
 # 📐  2D coordinate system
 <img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/window-coord.png?raw=true" width="676" height="529">
 
