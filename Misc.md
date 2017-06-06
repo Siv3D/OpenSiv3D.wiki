@@ -1,4 +1,6 @@
 # 🍪 Cookie clicker
+Original Cookie Clicker: http://orteil.dashnet.org/cookieclicker/
+
 ```cpp
 # include <Siv3D.hpp>
 
