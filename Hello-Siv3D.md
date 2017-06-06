@@ -58,6 +58,7 @@ void Main()
 
 # 📜 Writing to the application window
 <img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/print.png?raw=true" width="640" height="480">
+
 `Print <<` prints text and value to the application window.
 
 ```cpp
