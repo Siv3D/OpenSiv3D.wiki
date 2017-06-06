@@ -33,8 +33,8 @@
 - [x] RoundRect::drawShadow()
 - [x] Print() / Println()
 - [x] Icon
-- [ ] TextInput
-- [ ] ...
+- [x] TextInput
+- [x] Glyph
 
 ---------------------------
 
