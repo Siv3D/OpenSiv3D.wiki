@@ -1,7 +1,7 @@
 人気のつぶやきを作って遊べます。
 
 ### Downloads
-- [Ninkitter for Windows](https://github.com/Siv3D/File/blob/master/doc/demo/Ninkitter/Ninkitter.zip)
+- [Ninkitter for Windows](https://github.com/Siv3D/File/blob/master/doc/demo/Ninkitter/Ninkitter.zip?raw=true)
 - [Ninkitter for macOS]()
 
 ### Source code
