@@ -2,7 +2,7 @@
 
 ### Downloads
 - [Ninkitter for Windows](https://github.com/Siv3D/File/blob/master/doc/demo/Ninkitter/Ninkitter.zip?raw=true)
-- [Ninkitter for macOS]()
+- Ninkitter for macOS (準備中 6/9 頃公開)
 
 ### Source code
 Build with [OpenSiv3D v0.1.4](https://github.com/Siv3D/OpenSiv3D)
