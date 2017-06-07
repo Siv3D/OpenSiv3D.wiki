@@ -1,7 +1,6 @@
 ### Download
 - [Windows Desktop](https://github.com/Siv3D/OpenSiv3D/wiki/OpenSiv3D-SDK-for-Windows-Desktop)
 - [macOS](https://github.com/Siv3D/OpenSiv3D/wiki/OpenSiv3D-SDK-for-macOS)
-- [Demos](https://github.com/Siv3D/OpenSiv3D/wiki/Demos)
 - [Source](https://github.com/Siv3D/OpenSiv3D)
 - [Roadmap](https://github.com/Siv3D/OpenSiv3D/wiki/Roadmap)
 
@@ -10,6 +9,9 @@
 - [Features](https://github.com/Siv3D/OpenSiv3D/wiki/Features)
 - [License](https://github.com/Siv3D/OpenSiv3D/wiki/License)
 - [Contact](https://github.com/Siv3D/OpenSiv3D/wiki/Contact)
+
+### Demos
+- [Demos](https://github.com/Siv3D/OpenSiv3D/wiki/Demos)
 
 ### Support
 - Forum
