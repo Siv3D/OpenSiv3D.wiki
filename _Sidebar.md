@@ -11,7 +11,8 @@
 - [Contact](https://github.com/Siv3D/OpenSiv3D/wiki/Contact)
 
 ### Demos
-- [Demos](https://github.com/Siv3D/OpenSiv3D/wiki/Demos)
+- [Alpha254](https://github.com/Siv3D/OpenSiv3D/wiki/Alpha254)
+- [Ninkitter](https://github.com/Siv3D/OpenSiv3D/wiki/Ninkitter)
 
 ### Support
 - Forum
