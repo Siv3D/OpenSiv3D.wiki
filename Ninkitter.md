@@ -1,4 +1,4 @@
-つぶやきを作って遊べます。
+人気のつぶやきを作って遊べます。
 
 ### Downloads
 - [Ninkitter for Windows]()
