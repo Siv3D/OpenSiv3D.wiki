@@ -6,12 +6,14 @@
 
 #### 0.2
 - [ ] 2D Graphics
+- [ ] SDFFont
 - [ ] XInput
 - [ ] Gamepad
 - [ ] Kinect v2
 - [ ] GUI
 
 #### 0.1.5
+- [x] ScreenCapture
 - [ ] Polygon
 - [ ] TransformBlock2D
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
@@ -19,7 +21,6 @@
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
-- [ ] SDFFont
 - [ ] PutText()
 
 ---------------------------
