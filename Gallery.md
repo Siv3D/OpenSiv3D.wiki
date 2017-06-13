@@ -9,6 +9,7 @@ Gallery
 |    |**Runners2D**<br>aini_bellwood|
 |    |**keyboardcubing**<br>voidProc|
 |    |**ぼうバト**<br>ooryase|
+|    |**Killer Bright**<br>ポテトサラダ|
 
 
 
