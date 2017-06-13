@@ -8,7 +8,8 @@
 - [Home](https://github.com/Siv3D/OpenSiv3D/wiki)
 - [Features](https://github.com/Siv3D/OpenSiv3D/wiki/Features)
 - [License](https://github.com/Siv3D/OpenSiv3D/wiki/License)
-- [Contact](https://github.com/Siv3D/OpenSiv3D/wiki/Contact)
+- [Features](https://github.com/Siv3D/OpenSiv3D/wiki/Features)
+- [Gallery](https://github.com/Siv3D/OpenSiv3D/wiki/Gallery)
 
 ### Demos
 - [Alpha254](https://github.com/Siv3D/OpenSiv3D/wiki/Alpha254)
@@ -17,6 +18,7 @@
 ### Support
 - Forum
 - Slack
+- [Contact](https://github.com/Siv3D/OpenSiv3D/wiki/Contact)
 - Donations
 
 ### Tutorial
