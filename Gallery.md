@@ -7,6 +7,10 @@
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek2.png" width="320">|
 
+|CompassSimulator `石けん`<br>http://www.nicovideo.jp/watch/sm31316100 :jp:|
+|:----------|
+|<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/compass1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/compass2.png" width="320">|
+
 |TRIAREA `voidProc`<br>https://voidproc.itch.io/triarea :us:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea2.png" width="320">|
