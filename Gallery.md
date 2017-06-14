@@ -1,5 +1,4 @@
-🔹: OpenSiv3D  
-🔸: Siv3D  
+:us:: English :jp:: Japanese 🔹: OpenSiv3D 🔸: Siv3D  
 
 ## 2017
 |CORGI JUMP `voidProc` [🎞trailer](https://www.youtube.com/watch?v=ro1MbY3JtdY)<br>https://voidproc.itch.io/corgi-jump :us:🔸|
