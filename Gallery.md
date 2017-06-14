@@ -11,7 +11,7 @@
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea2.png" width="320">|
 
-|Runners2D `aini_bellwood`<br>http://aini-bellwood.jp/game/runners2d/index.html :us:|
+|Runners2D `aini_bellwood`<br>http://aini-bellwood.jp/game/runners2d/index.html :jp:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/runners2d1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/runners2d2.png" width="320">|
 
