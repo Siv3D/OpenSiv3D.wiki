@@ -1,4 +1,4 @@
-> :us:: English :jp:: Japanese 🔹: OpenSiv3D 🔸: Siv3D  
+> :us:: English :jp:: Japanese 🔵: OpenSiv3D 🔸: Siv3D  
 > Send me an [e-mail](https://github.com/Siv3D/OpenSiv3D/wiki/Contact) to post or update your application description.
 
 ## 2017
