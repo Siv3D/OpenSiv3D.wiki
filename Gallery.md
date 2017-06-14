@@ -1,4 +1,5 @@
 > :us:: English :jp:: Japanese 🔹: OpenSiv3D 🔸: Siv3D  
+> Send me an [e-mail](https://github.com/Siv3D/OpenSiv3D/wiki/Contact) to post or update your application's information.
 
 ## 2017
 |CORGI JUMP `voidProc` [🎞trailer](https://www.youtube.com/watch?v=ro1MbY3JtdY)<br>https://voidproc.itch.io/corgi-jump :us:🔸|
