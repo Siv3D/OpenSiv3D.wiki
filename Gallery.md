@@ -1,28 +1,28 @@
 ## 2017
-|CORGI JUMP `voidProc` :us:<br>https://voidproc.itch.io/corgi-jump|
+|CORGI JUMP `voidProc`<br>https://voidproc.itch.io/corgi-jump :us:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/corgi1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/corgi2.png" width="320">|
 
-|One week, My room `サークル 常夜灯` :jp:<br>https://www.freem.ne.jp/win/game/14961|
+|One week, My room `サークル 常夜灯`<br>https://www.freem.ne.jp/win/game/14961 :jp:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek2.png" width="320">|
 
-|TRIAREA `voidProc` :us:<br>https://voidproc.itch.io/triarea|
+|TRIAREA `voidProc`<br>https://voidproc.itch.io/triarea :us:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea2.png" width="320">|
 
-|Runners2D `aini_bellwood` :us:<br>http://aini-bellwood.jp/game/runners2d/index.html|
+|Runners2D `aini_bellwood`<br>http://aini-bellwood.jp/game/runners2d/index.html :us:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/runners2d1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/runners2d2.png" width="320">|
 
-|keyboardcubing `voidProc` :us:<br>http://voidproc.com/#prod-cube|
+|keyboardcubing `voidProc`<br>http://voidproc.com/#prod-cube :jp:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/keyboardcubing1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/keyboardcubing2.png" width="320">|
 
-|ぼうバト `ooryase` :jp:<br>https://www.freem.ne.jp/win/game/14341|
+|ぼうバト `ooryase`<br>https://www.freem.ne.jp/win/game/14341 :jp:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/bou1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/bou2.png" width="320">|
 
-|Killer Bright `ポテトサラダ` :jp:<br>https://www.freem.ne.jp/win/game/13747|
+|Killer Bright `ポテトサラダ`<br>https://www.freem.ne.jp/win/game/13747 :jp:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/killer-bright1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/killer-bright2.png" width="320">|
