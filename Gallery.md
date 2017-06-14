@@ -1,9 +1,9 @@
 ## 2017
-|CORGI JUMP `voidProc`<br>https://voidproc.itch.io/corgi-jump :us:|
+|CORGI JUMP `voidProc` [🎞trailer](https://www.youtube.com/watch?v=ro1MbY3JtdY)<br>https://voidproc.itch.io/corgi-jump :us:<br>|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/corgi1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/corgi2.png" width="320">|
 
-|One week, My room `サークル 常夜灯`<br>https://www.freem.ne.jp/win/game/14961 :jp:|
+|One week, My room `サークル 常夜灯` [🎞trailer](http://www.nicovideo.jp/watch/sm31336279) [📝review](http://www.moguragames.com/entry/12858/)<br>https://www.freem.ne.jp/win/game/14961 :jp:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek2.png" width="320">|
 
@@ -11,7 +11,7 @@
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/compass1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/compass2.png" width="320">|
 
-|TRIAREA `voidProc`<br>https://voidproc.itch.io/triarea :us:|
+|TRIAREA `voidProc` [🎞trailer](https://www.youtube.com/watch?v=wkcAZNcazm4)<br>https://voidproc.itch.io/triarea :us:|
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/triarea2.png" width="320">|
 
