@@ -12,16 +12,20 @@
 - [ ] Kinect v2
 - [ ] GUI
 
-#### 0.1.5
-- [x] ScreenCapture
+#### 0.1.6
 - [ ] Polygon
-- [ ] TransformBlock2D
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Camera2D
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
 - [ ] PutText()
+
+#### 0.1.5
+- [x] ScreenCapture
+- [x] TextBox
+- [ ] TransformBlock2D
+- [ ] ...
 
 ---------------------------
 
