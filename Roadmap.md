@@ -15,7 +15,6 @@
 #### 0.1.6
 - [ ] Polygon
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
-- [ ] Camera2D
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
@@ -25,7 +24,9 @@
 - [x] ScreenCapture
 - [x] TextBox
 - [x] CPUFeature
-- [ ] TransformBlock2D
+- [x] Transformer2D
+- [x] ScalableWindow
+- [x] Camera2D
 - [ ] ...
 
 ---------------------------
