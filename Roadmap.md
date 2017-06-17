@@ -24,6 +24,7 @@
 #### 0.1.5
 - [x] ScreenCapture
 - [x] TextBox
+- [x] CPUFeature
 - [ ] TransformBlock2D
 - [ ] ...
 
