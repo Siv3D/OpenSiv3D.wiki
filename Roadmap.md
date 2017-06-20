@@ -27,7 +27,7 @@
 - [x] Transformer2D
 - [x] ScalableWindow
 - [x] Camera2D
-- [ ] ...
+- [x] Polygon (partial)
 
 ---------------------------
 
