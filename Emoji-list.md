@@ -1,4 +1,4 @@
-## Smileys & People
+## Smileys
 
 |   |   |   |   |
 |----|----|----|----|
@@ -100,6 +100,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f648.png?raw=true" width="64" height="60">|See-No-Evil  <br>Monkey |U+1F648 |`🙈`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f649.png?raw=true" width="64" height="60">|Hear-No-Evil  <br>Monkey |U+1F649 |`🙉`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f64a.png?raw=true" width="64" height="60">|Speak-No-Evil  <br>Monkey |U+1F64A |`🙊`|
+
+## People
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f466.png?raw=true" width="64" height="60">|Boy |U+1F466 |`👦`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f466_1f3fb.png?raw=true" width="64" height="60">|Boy |U+1F466 U+1F3FB |`👦🏻`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f466_1f3fc.png?raw=true" width="64" height="60">|Boy |U+1F466 U+1F3FC |`👦🏼`|
