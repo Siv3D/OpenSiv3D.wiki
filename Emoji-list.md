@@ -1,9 +1,9 @@
-|    |    |    |    |
-|----|----|----|----|
-|<img src="" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|
-|hoge|Grinning Face|Grinning Face|Grinning Face|
-|`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|
-|L"hoge"|{}|{}|{}|
+|    |    |    |    |    |    |
+|----|----|----|----|----|----|
+|<img src="" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|
+|hoge|Grinning Face|Grinning Face|Grinning Face|Grinning Face|Grinning Face|
+|`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|
+|L"hoge"|{}|{}|{}|{}|{}|
 
 |    |    |    |    |
 |----|----|----|----|
