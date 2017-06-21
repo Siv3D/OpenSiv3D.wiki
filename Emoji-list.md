@@ -1,3 +1,5 @@
+## Smileys & People
+
 |   |   |   |   |
 |----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f600.png?raw=true" width="64" height="60">|Grinning Face |U+1F600 |`😀`|
@@ -1067,6 +1069,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f484.png?raw=true" width="64" height="60">|Lipstick |U+1F484 |`💄`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f48d.png?raw=true" width="64" height="60">|Ring |U+1F48D |`💍`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f48e.png?raw=true" width="64" height="60">|Gem Stone |U+1F48E |`💎`|
+
+## Animals & Nature
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f435.png?raw=true" width="64" height="60">|Monkey Face |U+1F435 |`🐵`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f412.png?raw=true" width="64" height="60">|Monkey |U+1F412 |`🐒`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f98d.png?raw=true" width="64" height="60">|Gorilla |U+1F98D |`🦍`|
@@ -1174,6 +1181,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f341.png?raw=true" width="64" height="60">|Maple Leaf |U+1F341 |`🍁`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f342.png?raw=true" width="64" height="60">|Fallen Leaf |U+1F342 |`🍂`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f343.png?raw=true" width="64" height="60">|Leaf Fluttering In  <br>Wind |U+1F343 |`🍃`|
+
+## Food & Drink
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f347.png?raw=true" width="64" height="60">|Grapes |U+1F347 |`🍇`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f348.png?raw=true" width="64" height="60">|Melon |U+1F348 |`🍈`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f349.png?raw=true" width="64" height="60">|Watermelon |U+1F349 |`🍉`|
@@ -1263,6 +1275,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f944.png?raw=true" width="64" height="60">|Spoon |U+1F944 |`🥄`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f52a.png?raw=true" width="64" height="60">|Hocho |U+1F52A |`🔪`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f3fa.png?raw=true" width="64" height="60">|Amphora |U+1F3FA |`🏺`|
+
+## Travel & Places
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f30d.png?raw=true" width="64" height="60">|Earth Globe  <br>Europe-Africa |U+1F30D |`🌍`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f30e.png?raw=true" width="64" height="60">|Earth Globe  <br>Americas |U+1F30E |`🌎`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f30f.png?raw=true" width="64" height="60">|Earth Globe  <br>Asia-Australia |U+1F30F |`🌏`|
@@ -1476,6 +1493,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f525.png?raw=true" width="64" height="60">|Fire |U+1F525 |`🔥`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f4a7.png?raw=true" width="64" height="60">|Droplet |U+1F4A7 |`💧`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f30a.png?raw=true" width="64" height="60">|Water Wave |U+1F30A |`🌊`|
+
+## Activities
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f383.png?raw=true" width="64" height="60">|Jack-O-Lantern |U+1F383 |`🎃`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f384.png?raw=true" width="64" height="60">|Christmas Tree |U+1F384 |`🎄`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f386.png?raw=true" width="64" height="60">|Fireworks |U+1F386 |`🎆`|
@@ -1534,6 +1556,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f0cf.png?raw=true" width="64" height="60">|Playing Card Black  <br>Joker |U+1F0CF |`🃏`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f004.png?raw=true" width="64" height="60">|Mahjong Tile Red  <br>Dragon |U+1F004 |`🀄`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f3b4.png?raw=true" width="64" height="60">|Flower Playing  <br>Cards |U+1F3B4 |`🎴`|
+
+## Objects
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f507.png?raw=true" width="64" height="60">|Speaker With  <br>Cancellation Stroke |U+1F507 |`🔇`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f508.png?raw=true" width="64" height="60">|Speaker |U+1F508 |`🔈`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f509.png?raw=true" width="64" height="60">|Speaker With One  <br>Sound Wave |U+1F509 |`🔉`|
@@ -1696,6 +1723,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f6e2.png?raw=true" width="64" height="60">|Oil Drum |U+1F6E2 |`🛢`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f52e.png?raw=true" width="64" height="60">|Crystal Ball |U+1F52E |`🔮`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f6d2.png?raw=true" width="64" height="60">|Shopping Trolley |U+1F6D2 |`🛒`|
+
+## Symbols
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f3e7.png?raw=true" width="64" height="60">|Automated Teller  <br>Machine |U+1F3E7 |`🏧`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f6ae.png?raw=true" width="64" height="60">|Put Litter In Its  <br>Place Symbol |U+1F6AE |`🚮`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f6b0.png?raw=true" width="64" height="60">|Potable Water  <br>Symbol |U+1F6B0 |`🚰`|
@@ -1901,6 +1933,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_26ab.png?raw=true" width="64" height="60">|Medium Black  <br>Circle |U+26AB |`⚫`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f534.png?raw=true" width="64" height="60">|Large Red Circle |U+1F534 |`🔴`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f535.png?raw=true" width="64" height="60">|Large Blue Circle |U+1F535 |`🔵`|
+
+## Flags
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f3c1.png?raw=true" width="64" height="60">|Chequered Flag |U+1F3C1 |`🏁`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f6a9.png?raw=true" width="64" height="60">|Triangular Flag On  <br>Post |U+1F6A9 |`🚩`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f38c.png?raw=true" width="64" height="60">|Crossed Flags |U+1F38C |`🎌`|
