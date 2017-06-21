@@ -817,6 +817,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f3fd.png?raw=true" width="64" height="60">|Emoji Modifier  <br>Fitzpatrick Type-4 |U+1F3FD |`🏽`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f3fe.png?raw=true" width="64" height="60">|Emoji Modifier  <br>Fitzpatrick Type-5 |U+1F3FE |`🏾`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f3ff.png?raw=true" width="64" height="60">|Emoji Modifier  <br>Fitzpatrick Type-6 |U+1F3FF |`🏿`|
+
+## Hands
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f4aa.png?raw=true" width="64" height="60">|Flexed Biceps |U+1F4AA |`💪`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f4aa_1f3fb.png?raw=true" width="64" height="60">|Flexed Biceps |U+1F4AA U+1F3FB |`💪🏻`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f4aa_1f3fc.png?raw=true" width="64" height="60">|Flexed Biceps |U+1F4AA U+1F3FC |`💪🏼`|
@@ -998,6 +1003,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f485_1f3fd.png?raw=true" width="64" height="60">|Nail Polish |U+1F485 U+1F3FD |`💅🏽`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f485_1f3fe.png?raw=true" width="64" height="60">|Nail Polish |U+1F485 U+1F3FE |`💅🏾`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f485_1f3ff.png?raw=true" width="64" height="60">|Nail Polish |U+1F485 U+1F3FF |`💅🏿`|
+
+## Body Parts
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f442.png?raw=true" width="64" height="60">|Ear |U+1F442 |`👂`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f442_1f3fb.png?raw=true" width="64" height="60">|Ear |U+1F442 U+1F3FB |`👂🏻`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f442_1f3fc.png?raw=true" width="64" height="60">|Ear |U+1F442 U+1F3FC |`👂🏼`|
@@ -1075,7 +1085,7 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f48d.png?raw=true" width="64" height="60">|Ring |U+1F48D |`💍`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f48e.png?raw=true" width="64" height="60">|Gem Stone |U+1F48E |`💎`|
 
-## Animals & Nature
+## Animals
 
 |   |   |   |   |
 |----|----|----|----|
@@ -1164,6 +1174,11 @@
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f577.png?raw=true" width="64" height="60">|Spider |U+1F577 |`🕷`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f578.png?raw=true" width="64" height="60">|Spider Web |U+1F578 |`🕸`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f982.png?raw=true" width="64" height="60">|Scorpion |U+1F982 |`🦂`|
+
+## Flowers, Plants, Trees, 
+
+|   |   |   |   |
+|----|----|----|----|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f490.png?raw=true" width="64" height="60">|Bouquet |U+1F490 |`💐`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f338.png?raw=true" width="64" height="60">|Cherry Blossom |U+1F338 |`🌸`|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/emoji/emoji_1f4ae.png?raw=true" width="64" height="60">|White Flower |U+1F4AE |`💮`|
