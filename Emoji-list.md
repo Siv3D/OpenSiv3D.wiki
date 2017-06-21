@@ -1,7 +1,12 @@
 |    |    |    |    |
 |----|----|----|----|
-|<img src="" width="64" height="64">|hoge|`U+1F600`|L"hoge"|
-|<img src="{}" width="64" height="64">|Grinning Face|`U+1F600`|{}|
+|<img src="" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|
+|hoge|Grinning Face|Grinning Face|Grinning Face|
+|`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|
+|L"hoge"|{}|{}|{}|
+
+|    |    |    |    |
+|----|----|----|----|
 |<img src="{}" width="64" height="64">|Grinning Face With Smiling Eyes|`U+1F601`|{}|
 |<img src="{}" width="64" height="64">|Face With Tears Of Joy|`U+1F602`|{}|
 |<img src="{}" width="64" height="64">|Rolling On The Floor Laughing|`U+1F923`|{}|
