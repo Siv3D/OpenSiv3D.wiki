@@ -1,7 +1,7 @@
 |    |    |    |    |    |    |
 |----|----|----|----|----|----|
 |<img src="" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|<img src="{}" width="64" height="64">|
-|hoge|Grinning Face|Grinning Face|Grinning Face|Grinning Face|Grinning Face|
+|hoge|Grinning Face|Grinning Face|Grinning Face|Face With Stuck-Out Tongue And Tightly-Closed Eyes|
 |`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|`U+1F600`|
 |L"hoge"|{}|{}|{}|{}|{}|
 
