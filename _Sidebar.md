@@ -13,7 +13,6 @@
 
 ### Demos
 - [Alpha254](https://github.com/Siv3D/OpenSiv3D/wiki/Alpha254)
-- [Ninkitter](https://github.com/Siv3D/OpenSiv3D/wiki/Ninkitter)
 
 ### Support
 - Forum
