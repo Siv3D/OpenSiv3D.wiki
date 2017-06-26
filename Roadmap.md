@@ -13,11 +13,12 @@
 - [ ] GUI
 
 #### 0.1.6
+- [ ] Effect
+- [ ] PutText()
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
-- [ ] PutText()
 
 ---------------------------
 
