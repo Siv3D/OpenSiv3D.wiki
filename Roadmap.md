@@ -13,14 +13,15 @@
 - [ ] GUI
 
 #### 0.1.6
-- [ ] Polygon
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
 - [ ] PutText()
 
-#### 0.1.5
+---------------------------
+
+#### 0.1.5 (26 June 2017)
 - [x] ScreenCapture
 - [x] TextBox
 - [x] CPUFeature
