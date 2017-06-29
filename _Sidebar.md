@@ -8,7 +8,6 @@
 - [Home](https://github.com/Siv3D/OpenSiv3D/wiki)
 - [Features](https://github.com/Siv3D/OpenSiv3D/wiki/Features)
 - [License](https://github.com/Siv3D/OpenSiv3D/wiki/License)
-- [Features](https://github.com/Siv3D/OpenSiv3D/wiki/Features)
 - [Gallery](https://github.com/Siv3D/OpenSiv3D/wiki/Gallery)
 
 ### Demos
