@@ -12,13 +12,18 @@
 - [ ] Kinect v2
 - [ ] GUI
 
-#### 0.1.6
-- [ ] Effect
+#### 0.1.7
 - [ ] PutText()
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
+
+#### 0.1.6
+- [x] Effect
+- [x] WaveSample
+- [ ] Wave
+- [ ] Audio
 
 ---------------------------
 
