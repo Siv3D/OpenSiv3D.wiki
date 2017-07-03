@@ -1,8 +1,5 @@
-#### 0.4
-- [ ] 3D Graphics
-
 #### 0.3
-- [ ] Sound
+- [ ] 3D Graphics
 
 #### 0.2
 - [ ] 2D Graphics
