@@ -10,6 +10,7 @@
 - [ ] GUI
 
 #### 0.1.7
+- [ ] Audio (macOS)
 - [ ] PutText()
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Point::paint() / Point::overPaint()
@@ -20,7 +21,7 @@
 - [x] Effect
 - [x] WaveSample
 - [ ] Wave
-- [ ] Audio
+- [ ] Audio (Windows)
 
 ---------------------------
 
