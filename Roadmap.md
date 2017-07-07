@@ -20,8 +20,8 @@
 #### 0.1.6
 - [x] Effect
 - [x] WaveSample
-- [ ] Wave
-- [ ] Audio (Windows)
+- [x] Wave
+- [x] Audio (Windows)
 
 ---------------------------
 
