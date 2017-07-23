@@ -22,6 +22,8 @@
 - [x] WaveSample
 - [x] Wave
 - [x] Audio (Windows)
+- [x] PlayingCard
+- [ ] Script (partial)
 
 ---------------------------
 
