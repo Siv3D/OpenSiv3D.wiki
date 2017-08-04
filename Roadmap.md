@@ -23,6 +23,8 @@
 - [x] Wave
 - [x] Audio (Windows)
 - [x] PlayingCard
+- [x] SceneManager
+- [x] Transition
 - [ ] Script (partial)
 
 ---------------------------
