@@ -1,3 +1,5 @@
+## Effect 1
+
 ```cpp
 # include <Siv3D.hpp>
 
@@ -50,6 +52,7 @@ void Main()
 }
 ```
 
+## Effect 2
 
 ```cpp
 # include <Siv3D.hpp>
