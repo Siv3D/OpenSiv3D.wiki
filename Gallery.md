@@ -6,7 +6,7 @@
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/corgi1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/corgi2.png" width="320">|
 
-|One week, My room `サークル 常夜灯` 🔸 [🎞trailer](http://www.nicovideo.jp/watch/sm31336279) [📝review](http://www.moguragames.com/entry/12858/)<br>https://www.freem.ne.jp/win/game/14961 :jp:|
+|One week, My room `サークル 常夜灯` 🔸 [🎞trailer](http://www.nicovideo.jp/watch/sm31336279) [📝review](http://www.moguragames.com/entry/12858/)<br>https://www.freem.ne.jp/win/game/14961 :jp:<br>https://joyato.itch.io/one-week-my-room :us: |
 |:----------|
 |<img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek1.png" width="320"> <img src="https://github.com/Siv3D/File/blob/master/doc/gallery/2017/oneweek2.png" width="320">|
 
