@@ -21,11 +21,13 @@
 - [x] Effect
 - [x] WaveSample
 - [x] Wave
-- [x] Audio (Windows)
 - [x] PlayingCard
 - [x] SceneManager
 - [x] Transition
-- [ ] Script (partial)
+- [x] PPM support
+- [x] Transformer2D update
+- [x] Script (partial)
+- [x] Audio (partial)
 
 ---------------------------
 
