@@ -8,6 +8,7 @@ void Main()
 
     const PlayingCard::Pack pack(100, Palette::Red);
     const Array<PlayingCard::Card> cards = PlayingCard::CreateDeck();
+
     auto deck = cards.shuffled().take(5);
 
     while (System::Update())
