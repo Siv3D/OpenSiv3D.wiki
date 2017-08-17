@@ -38,6 +38,7 @@
 - [Graphics](https://github.com/Siv3D/OpenSiv3D/wiki/Graphics)
 - [MessageBox](https://github.com/Siv3D/OpenSiv3D/wiki/MessageBox)
 - [PowerStatus](https://github.com/Siv3D/OpenSiv3D/wiki/PowerStatus)
+- [Glyph](https://github.com/Siv3D/OpenSiv3D/wiki/Glyph)
 - [Emoji list](https://github.com/Siv3D/OpenSiv3D/wiki/Emoji-list)
 
 #### HamFramework
