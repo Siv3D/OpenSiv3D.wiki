@@ -9,7 +9,7 @@ void Main()
     const Font font(80);
 
     DateTime time = DateTime::Now();
-    Transition transition(0.4s, 0.2s);
+    Transition transition(0.5s, 0.3s);
 
     while (System::Update())
     {
