@@ -49,3 +49,36 @@ void Main()
     }
 }
 ```
+
+
+```cpp
+# include <Siv3D.hpp>
+
+void Main()
+{
+    Effect effect;
+
+    while (System::Update())
+    {
+        const Vec2 p0 = Cursor::PreviousPos();
+        const Vec2 p1 = Cursor::Pos();
+        const int32 count = MouseL.pressed() ? 20 : 80;
+
+        for (auto i : step(count))
+        {
+            const Vec2 from = p0.lerp(p1, i / static_cast<double>(count));
+            const Vec2 v0 = Circular(Random(10.0, 100.0), Random(2_pi));
+
+            effect.add([from, v0](double t){
+                Triangle(from + v0 * t + t * t * Vec2(0, 320), 3, t * 100)
+                    .draw(HSV(t * 120, 0.8, 1.0, 1.0 - t * t));
+                return t < 1.0;
+            });
+        }
+
+        RenderStateBlock2D blend(BlendState::Additive);
+        effect.setSpeed(MouseL.pressed() ? 0.25 : 1.0);
+        effect.update();
+    }
+}
+```
