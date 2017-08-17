@@ -18,7 +18,7 @@ struct FloatingNumber : IEffect
     {
         m_font(m_number).drawAt(m_pos.movedBy(0, timeSec * -80), ColorF(HSV(100 - m_number, 1.0 - timeSec)));
 
-        return timeSec < 1.0; // effect will be removed after 1.0 second
+        return timeSec < 1.0; // removed after 1.0 second
     }
 };
 
@@ -35,7 +35,7 @@ void Main()
             // add effect using lambda
             effect.add([center = Cursor::Pos()](double t) {
                 Circle(center, 10 + t * 100).drawFrame(8, 0, ColorF(0.6, 0.8, 1.0, 1.0 - t));
-                return t < 1.0; // effect will be removed after 1.0 second
+                return t < 1.0; // removed after 1.0 second
             });
         }
 
