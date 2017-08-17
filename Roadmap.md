@@ -17,7 +17,9 @@
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
 
-#### 0.1.6
+---------------------------
+
+#### 0.1.6 (17 August 2017)
 - [x] Effect
 - [x] WaveSample
 - [x] Wave
