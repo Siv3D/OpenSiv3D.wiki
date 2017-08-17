@@ -44,6 +44,7 @@
 #### HamFramework
 - [MiniScene](https://github.com/Siv3D/OpenSiv3D/wiki/MiniScene)
 - [Rx](https://github.com/Siv3D/OpenSiv3D/wiki/Rx)
+- [PlayingCard](https://github.com/Siv3D/OpenSiv3D/wiki/PlayingCard)
 
 ### Example
 - [Breakout](https://github.com/Siv3D/OpenSiv3D/wiki/Breakout)
