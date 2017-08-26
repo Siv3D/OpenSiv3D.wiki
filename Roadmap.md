@@ -19,7 +19,9 @@
 
 #### 0.1.7
 - [x] Visual Studio 2017 15.3 support
-- [ ] BigFloat Math Functions
+- [x] BigFloat Math Functions
+- [x] GoldenRation, E
+- [ ] ...
 
 ---------------------------
 
