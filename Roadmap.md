@@ -9,13 +9,17 @@
 - [ ] Kinect v2
 - [ ] GUI
 
-#### 0.1.7
+#### 0.1.8
 - [ ] Audio (macOS)
 - [ ] PutText()
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
+
+#### 0.1.7
+- [x] Visual Studio 2017 15.3 support
+- [ ] BigFloat Math Functions
 
 ---------------------------
 
