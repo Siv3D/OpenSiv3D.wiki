@@ -21,6 +21,11 @@
 - [x] Visual Studio 2017 15.3 support
 - [x] BigFloat Math Functions
 - [x] GoldenRation, E
+- [x] SFMT
+- [x] Evaluater
+- [x] OptimalScreen
+- [x] RandomVec2(Circle)
+- [x] RandomVec2(Triangle)
 - [ ] ...
 
 ---------------------------
