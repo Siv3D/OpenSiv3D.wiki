@@ -26,7 +26,8 @@
 - [x] OptimalScreen
 - [x] RandomVec2(Circle)
 - [x] RandomVec2(Triangle)
-- [ ] ...
+- [x] Tobii (Windows)
+- [x] Math
 
 ---------------------------
 
