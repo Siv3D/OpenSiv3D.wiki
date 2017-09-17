@@ -30,24 +30,24 @@ void Main()
 <table><tr><th>Visual Studio</th><th>Xcode</th></tr>
 <tr><td><img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/log-vs.png?raw=true" width="320" height="300"></td><td><img src="https://github.com/Siv3D/File/blob/master/doc/tutorial/log-xcode.png?raw=true" width="320" height="300"></td></tr></table>
 
-`Log <<` prints text and value to the console output window of your IDE. On Visual Studio, console output window will not be activated for `Start Without Debugging`, but `Start Debugging`.
+`Output <<` prints text and value to the console output window of your IDE. On Visual Studio, console output window will not be activated for `Start Without Debugging`, but `Start Debugging`.
 
 ```cpp
 # include <Siv3D.hpp>
 
 void Main()
 {
-    Log << L"Hello, Siv3D!";
+    Output << L"Hello, Siv3D!";
 
-    Log << L"1 + 1 = " << (1 + 1);
+    Output << L"1 + 1 = " << (1 + 1);
 
-    Log << Vec2(12.3, 45.6);
+    Output << Vec2(12.3, 45.6);
 
-    Log << Rect(100, 200, 500, 300);
+    Output << Rect(100, 200, 500, 300);
 
-    Log << DateTime::Now();
+    Output << DateTime::Now();
 
-    Log << Range(1, 10);
+    Output << Range(1, 10);
 
     while (System::Update())
     {
