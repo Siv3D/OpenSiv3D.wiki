@@ -17,7 +17,9 @@
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
 
-#### 0.1.7
+---------------------------
+
+#### 0.1.7 (15 September 2017)
 - [x] Visual Studio 2017 15.3 support
 - [x] BigFloat Math Functions
 - [x] GoldenRation, E
