@@ -8,8 +8,6 @@
 - [ ] Gamepad
 - [ ] Kinect v2
 - [ ] GUI
-
-#### 0.1.8
 - [ ] Audio (macOS)
 - [ ] PutText()
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
