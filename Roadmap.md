@@ -2,7 +2,6 @@
 - [ ] 3D Graphics
 
 #### 0.2
-- [ ] 2D Graphics
 - [ ] SDFFont
 - [ ] XInput
 - [ ] Gamepad
