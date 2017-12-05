@@ -7,7 +7,6 @@
 - [ ] Gamepad
 - [ ] Kinect v2
 - [ ] GUI
-- [ ] Audio (macOS)
 - [ ] PutText()
 - [ ] More Geometry2D::Intersect() and More Geometry2D::Contains()
 - [ ] Point::paint() / Point::overPaint()
