@@ -1,7 +1,7 @@
 #### 0.3
 - [ ] 3D Graphics
 
-#### 0.2
+#### 0.2.1
 - [ ] SDFFont
 - [ ] XInput
 - [ ] Gamepad
@@ -12,6 +12,26 @@
 - [ ] Point::paint() / Point::overPaint()
 - [ ] Rect::paint() / Rect::overPaint()
 - [ ] Line::paint() / Line::overPaint()
+
+#### 0.2.0
+- [x] Xcode 9.2 support
+- [x] Visual Studio 2017 15.5 support
+- [x] make String internal format UTF-32
+- [x] Asset
+- [x] Serializer / Deserializer
+- [x] In-app IME Window (Windows)
+- [x] Placeholder_t
+- [x] LienseManager
+- [x] Improve TextWriter
+- [x] Improve Unicode encoding
+- [x] Indexed
+- [x] fix OptimalScreen
+- [x] TOMLReader
+- [x] CSVData
+- [x] INIData
+- [x] Improve support for mac App sandbox mode
+- [ ] Improve Audio
+- [ ] Improve Polygon
 
 ---------------------------
 
